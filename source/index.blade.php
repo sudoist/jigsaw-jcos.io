@@ -41,7 +41,7 @@
         @endforeach
     </div>
 
-    @include('_components.newsletter-signup')
+    @include('_components.support-cta')
 
     @php
         // Get non-featured posts & sort by date descending
