@@ -20,7 +20,6 @@ This starter template includes samples of common page types, and comes pre-confi
 - Syntax highlighting using [highlight.js](https://highlightjs.org/)
 - A script that automatically generates a `sitemap.xml` file
 - A custom 404 page
-- A component for accepting signups for a [Mailchimp](https://mailchimp.com/) newsletter
 - A sample contact form
 - A search bar powered by [Fuse.js](http://fusejs.io/) and [Alpine.js](https://alpinejs.dev/), which indexes your content automatically and requires zero configuration
 
