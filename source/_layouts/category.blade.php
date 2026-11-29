@@ -49,5 +49,4 @@
         @endforeach
     </div>
 
-    @include('_components.newsletter-signup')
 @stop
