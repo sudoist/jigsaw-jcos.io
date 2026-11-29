@@ -17,7 +17,7 @@ description: Support my site
         <h4> Thank you very much! </h4>
     </div>
 
-    <div class="mt-8 pt-6">
+    <div class="mt-4">
         <iframe id='kofiframe' class='block w-full border-0' src='https://ko-fi.com/sudoist/?hidefeed=true&widget=true&embed=true&preview=true' height='712' title='sudoist'></iframe>
     </div>
 @endsection
