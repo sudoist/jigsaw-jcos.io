@@ -45,5 +45,6 @@
                 class="block mt-0 mb-4 text-sm no-underline {{ $page->isActive('/contact') ? 'active [#b99128]' : 'text-gray-800 hover:[#b99128]' }}"
             >Resume</a>
         </li>
+        <li class="pl-4 mb-4"><button type="button" data-theme-toggle aria-label="Switch theme" class="theme-toggle text-sm">Toggle light / dark theme</button></li>
     </ul>
 </nav>
