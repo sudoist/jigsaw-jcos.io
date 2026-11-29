@@ -1,6 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
     <head>
+        <script>
+            try { document.documentElement.classList.toggle("dark", localStorage.getItem("blog-theme") !== "light"); } catch (e) {}
+        </script>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         <meta http-equiv="x-ua-compatible" content="ie=edge">
@@ -85,6 +88,25 @@
         </footer>
 
         <script src="{{ mix('js/main.js', 'assets/build') }}"></script>
+
+        <script>
+            document.querySelectorAll('[data-theme-toggle]').forEach(function (button) {
+                function sync() {
+                    var dark = document.documentElement.classList.contains('dark');
+                    button.setAttribute('aria-pressed', String(dark));
+                    button.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+                }
+                sync();
+                button.addEventListener('click', function () {
+                    var dark = document.documentElement.classList.toggle('dark');
+                    try { localStorage.setItem('blog-theme', dark ? 'dark' : 'light'); } catch (e) {}
+                    document.querySelectorAll('[data-theme-toggle]').forEach(function (item) {
+                        item.setAttribute('aria-pressed', String(dark));
+                        item.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+                    });
+                });
+            });
+        </script>
 
         @stack('scripts')
     </body>

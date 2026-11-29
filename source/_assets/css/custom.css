@@ -53,3 +53,16 @@ body, header, footer {
 h1 {
     color: #a9a9b3;
 }
+
+/* Light mode: retain the existing dark appearance as the default. */
+html:not(.dark) body, html:not(.dark) header, html:not(.dark) footer {
+    background-image: none;
+    background-color: #f7f7f7;
+    color: #292929;
+}
+html:not(.dark) h1, html:not(.dark) h2, html:not(.dark) h3, html:not(.dark) h4, html:not(.dark) h5, html:not(.dark) h6,
+html:not(.dark) p, html:not(.dark) li, html:not(.dark) a, html:not(.dark) .theme-toggle { color: #374151; }
+html:not(.dark) a:hover, html:not(.dark) .theme-toggle:hover { color: #87610d; }
+html:not(.dark) header img[src$="logo-white.png"] { filter: invert(1); }
+html:not(.dark) header .animate-typing { color: #292929; border-color: #292929; }
+.theme-toggle:focus-visible { outline: 2px solid #b99128; outline-offset: 4px; }
