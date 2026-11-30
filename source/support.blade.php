@@ -17,7 +17,9 @@ description: Support my site
         <h4> Thank you very much! </h4>
     </div>
 
-    <div class="mt-4 rounded-2xl bg-white p-4 sm:p-6">
-        <iframe id='kofiframe' class='block w-full border-0 bg-white' src='https://ko-fi.com/sudoist/?hidefeed=true&widget=true&embed=true&preview=true' height='712' title='Support sudoist on Ko-fi'></iframe>
+    <div class="mt-8 flex justify-center">
+        <a href="https://ko-fi.com/sudoist" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-lg px-6 py-3 font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4" style="background-color: #b99128; color: #171717;">
+            🍚 Buy Me Rice
+        </a>
     </div>
 @endsection
