@@ -9,12 +9,8 @@ featured: false
 categories: [ anything-goes ]
 ---
 
-Happy New Year, everyone! 🎉
+Happy New Year!
 
-As we step into 2025, I want to take a moment to thank all of you who’ve visited my blog, read my posts, or shared your thoughts over the past year. Your support and engagement are very appreciated.
+More projects, more games, more active here and hopefully fewer items in my backlog this year.
 
-Here’s to a new year filled with exciting projects, fun hobbies, and unforgettable moments. Wishing you all a fantastic year ahead.
-
-Let’s make it a great one together!
-
-### John
+— John
