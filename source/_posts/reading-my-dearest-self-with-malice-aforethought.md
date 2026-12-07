@@ -3,7 +3,7 @@ extends: _layouts.post
 section: content
 title: "Reading: My Dearest Self With Malice Aforethought (COMPLETED)"
 date: 2025-03-14
-description: A fast-paced, action-packed manhwa set in a war-torn world, featuring dynamic battles and deep character conflicts. If you love historical warfare and mercenary stories, this is a must-read!
+description: A completed psychological thriller manga filled with unexpected twists and deep character conflicts.
 cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1741947262/hugo/jcos.io/mouje0gce1hkc2lbltps.webp
 featured: false
 categories: [ reading, manga, favorites ]

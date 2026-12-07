@@ -2,8 +2,13 @@
 <html lang="en" class="dark">
     <head>
         <script>
-            try { document.documentElement.classList.toggle("dark", localStorage.getItem("blog-theme") !== "light"); } catch (e) {}
+            try {
+                document.documentElement.classList.toggle("dark", localStorage.getItem("blog-theme") !== "light");
+            } catch (e) {}
         </script>
+        <style>
+            html:not(.dark) body, html:not(.dark) header, html:not(.dark) footer { background-color: #f7f7f7; color: #292929; }
+        </style>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         <meta http-equiv="x-ua-compatible" content="ie=edge">

@@ -3,7 +3,7 @@ extends: _layouts.post
 section: content
 title: How to Use AWS S3 or DigitalOcean Spaces for WordPress Media (No Plugin Needed)
 date: 2025-03-19
-description: A quick guide to user S3 or Spaces as media library in WordPress.
+description: A quick guide to using S3 or Spaces as a media library in WordPress.
 cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1742379859/hugo/jcos.io/jj4w4nfq5fbjqdmd4o93.png
 featured: true
 categories: [ dev ]
