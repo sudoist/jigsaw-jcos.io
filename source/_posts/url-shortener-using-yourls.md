@@ -9,6 +9,8 @@ featured: false
 categories: [ project ]
 ---
 
+> **Historical note:** This guide reflects a 2016 YOURLS installation. Review the current YOURLS documentation and security requirements before applying it today.
+
 Finding an unused domain name is hard, finding available short domains is even harder.
 
 Last Christmas I got myself this new domain for my URL shortener. JCOS.IO yeah!

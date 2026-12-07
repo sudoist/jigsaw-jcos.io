@@ -12,9 +12,9 @@ pagination:
 
     <hr class="border-b my-6">
 
-    <div class="columns-1 sm:columns-2 gap-6">
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
         @foreach ($pagination->items as $post)
-            <div class="break-inside-avoid mb-6">
+            <div>
                 @include('_components.post-preview-inline')
             </div>
 

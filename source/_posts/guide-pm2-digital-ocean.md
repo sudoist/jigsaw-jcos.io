@@ -9,6 +9,8 @@ featured: true
 categories: [ dev ]
 ---
 
+> **Historical note:** This guide was written for the tooling and deployment practices available in 2020. Verify current Node.js, PM2, and DigitalOcean guidance before using it in production.
+
 ## Set up
 
 - LEMP droplet from marketplace
