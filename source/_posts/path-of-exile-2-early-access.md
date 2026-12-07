@@ -1,57 +1,33 @@
 ---
 extends: _layouts.post
 section: content
-title: "Path of Exile 2 Hype: Preload, Play, and Let’s Dive In!"
+title: "Path of Exile 2 — Early Access"
 date: 2024-12-06
-description: After years of being an exile, diving deep into Wraeclast’s unforgiving world, the time has finally come to venture into the highly-anticipated Path of Exile 2.
+description: From Talisman League to Path of Exile 2. Going into early access with a Witch, a minion build, and no guides.
 cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_800/hugo/jcos.io/65c36bde-2a7c-4722-89d2-d3e9aaebf770.png
 featured: false
 categories: [ gaming ]
 ---
 
-### Still Sane Exile?
+### Still sane, exile?
 
-After years of being an exile, diving deep into Wraeclast’s unforgiving world, the time has finally come to venture into the highly-anticipated Path of Exile 2.
+I've been playing Path of Exile since Talisman League, and in a few hours, I'll finally get to play Path of Exile 2.
 
-The hype is real, and the countdown has begun—I’ll be jumping in within just a few hours.
+This is actually the first game I've ever bought an early access key for.
 
-### Early Access: It’s Finally Here
+I just finished Settlers of Kalguur with 36/40 challenges, my personal best so far. Now I've got PoE2 preloading on Steam.
 
-I’m thrilled to have secured early access to Path of Exile 2.
+### Play Now, Build Later
 
-This is my first ever game to pre order buy an early access key.
+As usual, I'm going with the Witch and a minion build.
 
-Like many of you, I’ve already preloaded the game on Steam. As the download progresses, I can’t help but reminisce about my long journey through Path of Exile.
+SSF, no guides, no checking the meta. I'll figure things out as I go. Part of the fun for me is discovering what works and what doesn't.
 
-From the moment I first stepped into the Talisman League, to recently wrapping up the Settlers of Kalguur League with my best performance ever—36/40 challenges completed!
+Hopefully, PoE2 gives me another reason to spend an unhealthy amount of time playing Path of Exile.
 
-It’s been a wild and rewarding ride, and I’m ready for the next one.
+See you in Wraeclast.
 
-### Going In Raw: The Witch Awaits
-
-For my first foray into PoE2, I’ve decided to stick with my favorite class(The Witch) and lean into a minion build.
-
-True to my style, I’m going in raw this time: no guides, no meta-checking, just pure exploration and improvisation in SSF.
-
-There’s something incredibly liberating about letting the game surprise you, especially with the rich complexity GGG is known for.
-
-### Anticipation and Excitement
-
-I’m wishing everyone heading into the game today the best of luck and hope that PoE2 lives up to our expectations.
-
-Grinding Gear Games has a track record of delivering deep, immersive experiences, so I’m optimistic that this next chapter will be nothing short of incredible.
-
-Whether you’re a seasoned veteran or a newcomer, may your loot be plentiful and your RNG kind.
-
-### A Message to Fellow Exiles
-
-If you’re downloading the game right now, just like me, let’s share this moment of excitement together.
-
-The years of waiting and speculating are over—it’s time to carve our names into the annals of Wraeclast once again.
-
-Let’s go, exiles, and make this journey unforgettable.
-
-I’ll see you in Path of Exile 2. LOG IN.
+**LOG IN.**
 
 GLHF
 
