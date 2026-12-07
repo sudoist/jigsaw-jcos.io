@@ -28,7 +28,7 @@ Most of what I like about Laravel Idea comes down to navigation and autocompleti
 
 These might seem like small things, but when you're constantly switching between classes and Blade files, they make a difference.
 
-I've gotten so used to these features that using PhpStorm without Laravel Idea feels like using VS Code (no offense). Haha.
+I've gotten so used to these features that using PhpStorm without Laravel Idea feels like using VS Code. Haha.
 
 ### Installation
 
