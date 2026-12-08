@@ -9,27 +9,29 @@ featured: false
 categories: [ gaming ]
 ---
 
-## TL;DR
+I've been playing Slay the Spire on and off lately.
 
-I’ve been playing Slay the Spire on and off lately.
+It's a roguelike deck-builder where you pick a character, build your deck, and try to make it to the end.
 
-It’s a roguelike deck-builder where you choose a character, build up a deck run after run, and try to climb higher each time with better combos and strategies.
+What I like about this game is that I can stop playing whenever I need to.
 
-Highly recommended!
+It's turn-based. I can play a few turns, get interrupted by a toddler asking for snacks, and continue playing later.
 
-## Gameplay
+The autosave helps too.
 
-What I like most: it doesn’t punish you for putting it down.
+### Building a deck
 
-Since it’s turn-based, there’s no rush to act. You can play a few turns, get interrupted (say, by a toddler demanding snacks), and come back later without losing your flow.
+I enjoy finding broken card and relic combinations, whether I figure them out myself or see someone doing it on YouTube and try it out.
 
-The autosave between turns helps too.
+Since every run is different, you can't really follow a build exactly. You just need to have a general idea of what you're trying to achieve and work with whatever the game gives you.
 
-The card mechanics are deep enough to experiment with builds but simple enough not to feel overwhelming.
+Making a build work and eventually beating the Heart is very satisfying.
 
----
+I had a harder time doing this with Defect.
 
-#### Screenshots
+I've bought this game on Android, Steam, and Switch.
+
+### Screenshots
 
 <div class="columns-2 md:columns-3 gap-4 space-y-4">
     <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754443853/hugo/jcos.io/slay-the-spire/wsl2hv8zeiupmkbtpme5.png" class="m-1" data-lightbox="gallery" data-title="Image 1">
@@ -51,7 +53,7 @@ The card mechanics are deep enough to experiment with builds but simple enough n
 
 ---
 
-#### A few gameplay recordings
+### A few gameplay recordings
 
 <div class="columns-1 md:columns-2 gap-4 space-y-4">
 
@@ -72,33 +74,14 @@ The card mechanics are deep enough to experiment with builds but simple enough n
     </div>   
 </div>
 
-> Switch recordings only capture last 30 seconds of gameplay.  
-> Not sure how my Watcher and other heart kills captures got lost.
+Switch recordings only capture the last 30 seconds of gameplay.
 
-## Story
+Not sure how my Watcher and other Heart kill recordings got lost.
 
-Not a story-heavy game, but one that sticks with you because of how tight and replayable the core experience is.
+### December 2026 Update
 
-## Notables
+I think I only got to Ascension 3 or 4 before I stopped playing.
 
-#### Strengths: 
-  - Thinking game that respects your time
-  - Smooth deck-building and card synergies
-  - Great for multitasking or parenting
+Too many other games to play. Haha.
 
-#### Weaknesses:
-  - Can be frustrating when RNG isn’t on your side
-  - Brute-forcing specific builds isn’t always viable
-
-#### Best Played 0n:
-  - Mobile, Switch, or Steam Deck—any platform where you can pause and come back later
-    - (I bought it on multiple platforms!)
-
-## My Thoughts
-
-There’s a nice rhythm to playing it in a relaxed way. You get to make small, satisfying decisions without needing long sessions or full focus.
-
-Try it out.
-
-> I avoided the point system because I am not a reviewer or a critic and this is mostly for fun.  
-> Wanted to share recommendations for people who want to try something new.
+Recommended!
