@@ -68,18 +68,3 @@ A thing I noticed is where filing takes most of the time when building.
     </a>
 </div>
 
----
-
-If you would also like to build this kit you can get it on Amazon with the link below.
-
-<div class="flex justify-center">
-    <a href="https://amzn.to/2PlQN5R">
-        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_500/hugo/jcos.io/build-mg-gn-x/20190720_230429_xymo3u" class="rounded-lg shadow-lg" alt="Model Kit: MG GN-X">
-    </a>
-</div>
-
-#### [Model Kit: Bandai Hobby GN-X Gundam Bandai Master Grade Action Figure](https://amzn.to/2PlQN5R)
-
->*I don't get any commission from Amazon for purchases made through these links.*
-
->*Will probably set it up later.*
