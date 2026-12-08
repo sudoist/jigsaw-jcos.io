@@ -9,7 +9,7 @@ featured: false
 categories: [ anything-goes, project ]
 ---
 
-### Ahhh anime, don't we all thought of being a main character before?
+### Ahhh anime, haven't we all thought of being a main character before?
 
 When I was a kid I remember first anime I watched was Dragon Ball.
 
@@ -19,7 +19,7 @@ He destroys planets and kills people but he was awesome I think he's cooler than
 So just a regular day.
 Checking latest chapters of Mangas and Reddit for spoilers.
 
-Well, recently I'm seeing lot of stories about Isekai or moving to another world.
+Well, recently I'm seeing a lot of stories about Isekai or moving to another world.
 Usually by accidentally getting sucked by a portal or some thing, think of Jumanji.
 
 I remember Fushigi Yuugi and The Vision of Escaflowne for this genre.
@@ -42,7 +42,7 @@ I can edit my face to have hidden eyes hehehe.
 
 #### Here is what happened next:
 
-1. Took a selfie. Yeah I don't do this a lot, I think it's kind embarrassing but for the cause I got thru it.
+1. Took a selfie. Yeah I don't do this a lot, I think it's kind of embarrassing but for the cause I got thru it.
 
 ![Before Edit](https://res.cloudinary.com/langitlupakintoncloud/image/upload/hugo/jcos.io/photo-to-gentai_tiwifo.jpg)
 
@@ -60,7 +60,7 @@ I name this **Sir Atbu** sama. Here we have the first masterpiece of photo editi
 
 I chuckled to that while typing. Great way to start updating this site again.
 
-This was image was fun to make and something different from coding.
+This image was fun to make and something different from coding.
 
 That's all. I can't think of anything else. Bye.
 
