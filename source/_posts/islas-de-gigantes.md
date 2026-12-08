@@ -23,6 +23,15 @@ Feels good to see this being used by other people.
 
 Maybe I'll try to add some more blogs that use my photos.
 
+### December 2026 update
+
+It's nice to see that some of my photos are still being used after all these years. Here are a few more websites using them:
+
+- [Capy Trips — Carles, Philippines](https://capytrips.com/city/carles-philippines)
+- [Out of Town Blog — Islas de Gigantes Travel Guide](https://outoftownblog.com/diy-travel-guide-islas-de-gigantes-itinerary-budget-travel-tips-and-more/) (two photos)
+- [Two Monkeys Travel Group — DIY Travel Guide to Islas de Gigantes](https://twomonkeystravelgroup.com/diy-travel-guide-islas-de-gigantes/)
+
+
 Happy travelling!
 
 Photo by&nbsp;[John Cosio](https://unsplash.com/photos/xCZ8ynsCfrw?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)&nbsp;on&nbsp;[Unsplash](https://unsplash.com/@jcosio?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
