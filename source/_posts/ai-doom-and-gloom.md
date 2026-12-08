@@ -4,6 +4,7 @@ section: content
 title: AI Doom and Gloom
 date: 2026-12-08
 description: My thoughts on AI, software development, job security and what happens when everyone gets replaced.
+cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1796747298/hugo/jcos.io/zhzviwmk8hcvap4cngpa.png
 featured: false
 categories: [ dev ]
 ---
