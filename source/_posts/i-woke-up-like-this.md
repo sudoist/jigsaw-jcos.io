@@ -11,11 +11,11 @@ categories: [ anything-goes ]
 
 One day, there was a boy who went to hang out with his friends.
 
-There they had a couple of couple of beers.
+There they had a couple of beers.
 
 After some time he got drunk and went home.
 
-When he woke up he remembered the Ukelele they were playing.
+When he woke up he remembered the ukulele they were playing.
 
 He was still dizzy and could throw up but he went for his guitar then went into the wheatfield.....
 
@@ -27,6 +27,6 @@ And poof! it became Koko Krunch..... Errr the video below.
 
 >*Not very pretty to watch when I think about it now.*
 
->*Title should be drunk guy with hangover tries to play guitar
+>*Title should be drunk guy with hangover tries to play guitar*
 
 Photo by [Mikhail Vasilyev](https://unsplash.com/@miklevasilyev?utm_medium=referral&utm_campaign=photographer-credit&utm_content=creditBadge)
