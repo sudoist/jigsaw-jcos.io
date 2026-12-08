@@ -13,7 +13,7 @@ Well hello there! Got some new toys from [Humble Bundle](https://www.humblebundl
 
 Pretty good deal at $15 you get 5-7 games.
 
-First time in a while playing some games that actually have and ending.
+First time in a while playing some games that actually have an ending.
 
 For some time I was into MMORPGs, DoTA, mobile games(Clash of Clans, Summoners War) but sometimes it’s good to go back to basics.
 
