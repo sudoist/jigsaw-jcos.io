@@ -3,7 +3,7 @@ extends: _layouts.post
 section: content
 title: "New Hobby: Building little plastic Gundam models"
 date: 2019-04-10
-description: Last week I got back from Japan. While I was there, the toys especially Gundam kits seems cheaper so I picked up a couple.
+description: Last week I got back from Japan. While I was there, the toys especially Gundam kits seemed cheaper so I picked up a couple.
 cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_800/hugo/jcos.io/building-little-plastic-gundam-models/20190406_145636_wuwam7.jpg
 featured: false
 categories: [ gunpla ]
@@ -13,7 +13,7 @@ categories: [ gunpla ]
 
 Last week I got back from Japan.
 
-While I was there, the toys especially Gundam kits seems cheaper so I picked up a couple.
+While I was there, the toys especially Gundam kits seemed cheaper so I picked up a couple.
 
 ### Built my first Gundam
 
@@ -23,7 +23,7 @@ Duo’s Deathscythe was my favorite and was really lucky I got to pick this up.
 
 ### Building Process
 
-I’ve had some toys like this when I was a little so it was fairly easy.
+I’ve had some toys like this when I was little so it was fairly easy.
 
 Follow the instructions even if written in Japanese is clear.
 
@@ -98,7 +98,7 @@ If you would also like to build this kit you can get it on Amazon with the link 
 
 Got and built a Gundam kit and hooked.
 
-Know where to buy Gundam that ships internationally? Any good tutorials for beginner on painting?
+Know where to buy Gundam that ships internationally? Any good tutorials for beginners on painting?
 
 Want to share your builds?
 
