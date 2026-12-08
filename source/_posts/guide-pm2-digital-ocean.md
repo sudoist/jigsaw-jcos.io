@@ -3,7 +3,7 @@ extends: _layouts.post
 section: content
 title: "Guide: Setting up multiple Node.js applications on DigitalOcean"
 date: 2020-11-08
-description: Setting up guide for multiple node applications on a single pm2 instance.
+description: Setting up guide for multiple Node.js applications on a single PM2 instance.
 cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_800/hugo/jcos.io/sgbiyixdr1hkfuuuy7fr.jpg
 featured: true
 categories: [ dev ]
@@ -22,11 +22,11 @@ I am updating my portfolio website and running all the public apps I can on one 
 
 Is it recommended? Not sure.. Probably not advisable but if you're broke like me, even the lowest droplet can handle most of my demo sites.
 
-My goal is to have node and php apps play together in one server.
+My goal is to have Node.js and PHP apps play together in one server.
 
 All seems to work well but it goes south when running the Nuxt app.
 
-PM2 is stopping for my API when starting Nuxt and then stopping Nuxt when starting the API.
+PM2 is stopping my API when starting Nuxt and then stopping Nuxt when starting the API.
 
 I had to use my Full Stackoverflow skills to make this work.
 
@@ -105,7 +105,7 @@ module.exports = {
 }
 ```
 
-After these are in place just restart pm2 and the sites should be back up now.
+After these are in place just restart PM2 and the sites should be back up now.
 
 ```
 pm2 kill
@@ -118,12 +118,6 @@ pm2 start
 [Express API](https://api.labada.tigasoft.dev/api/order/5f9ccfe54dcc92012501909e)
 
 [Nuxt.js app](https://tictacvue.tigasoft.dev/)
-
-### I almost forgot
-
-If you want to try out DigitalOcean, you can use my [referral link](https://m.do.co/c/83cff1ac53a7).
-
-Using my link saves us both some extra hosting money.
 
 ## Closing
 

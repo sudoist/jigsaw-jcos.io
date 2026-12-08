@@ -23,13 +23,13 @@ Maybe the readers and the ads will come in time but that is not the target now.
 
 With this I think I’ll be able to add more stuff since I’m not concerned about how many words in a post, does it pass SEO checklists.
 
-I’ve remove the ads. There are useless since there aren’t that many viewers and posts anyways. LOL
+I’ve removed the ads. They are useless since there aren’t that many viewers and posts anyways. LOL
 
 For now I’ll just make this like my personal page or something like my Facebook wall.
 
 Post whatever I want without anymore guidelines to follow.
 
-There were some stuff I was into back then like “How to get reader’s attention with titles”, “Make quality content to get followers”, “[How to monetize your website](ways-make-money-website)” and so on.
+There were some stuff I was into back then like “How to get reader’s attention with titles”, “Make quality content to get followers”, “[How to monetize your website](/posts/ways-make-money-from-website/)” and so on.
 
 Since I just use Facebook for messenger. (People are still easier to contact with Facebook/Messenger)
 
