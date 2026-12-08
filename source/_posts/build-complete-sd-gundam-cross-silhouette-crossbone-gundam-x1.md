@@ -59,22 +59,6 @@ I’ll be calling this Photoshop since that’s what it’s commonly called but 
     </a>
 </div>
 
----
-
-If you would also like to build this kit you can get it on Amazon with the link below.
-
-This kit only comes in SD frame, Cross Silhouette frame sold separately.
+This kit only comes with the SD frame. The Cross Silhouette frame is sold separately.
 
 I don't have one yet.
-
-<div class="flex justify-center">
-    <a href="https://amzn.to/2T0zqIO">
-        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_500/hugo/jcos.io/affiliates/sdcrossbones_ir20cq.jpg" class="rounded-lg shadow-lg" alt="Model Kit: SD Gundam Cross Silhouette Crossbone Gundam X1">
-    </a>
-</div>
-
-#### [Model Kit: SD Gundam Cross Silhouette Crossbone Gundam X1](https://amzn.to/2T0zqIO)
-
->*I don't get any commission from Amazon for purchases made through these links.*
-
->*Will probably set it up later.*
