@@ -17,7 +17,7 @@ Got hooked into playing Warframe. (Stopped playing for now)
 
 This took longer than expected. There were many pieces to put together but relaxing as usual.
 
-The pilot is really small. I'm considering painting this in a later time.
+The pilot is really small. I'm considering painting this at a later time.
 
 I will post on my attempt at painting someday.
 
@@ -26,7 +26,7 @@ We have this Gundam GN-X from Gundam 00 series.
 I'm able to catch it on tv occasionally to have an idea of this series.
 Especially that scene with Lockon...
 
-He looks like an insect, maybe a bumble bee.
+He looks like an insect, maybe a bumblebee.
 
 ### Building Process
 
@@ -63,8 +63,8 @@ A thing I noticed is where filing takes most of the time when building.
     <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_800/hugo/jcos.io/build-mg-gn-x/20190722_013813_mu62da.jpg" class="m-1" data-lightbox="gallery" data-title="Image 6">
         <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_800/hugo/jcos.io/build-mg-gn-x/20190722_013813_mu62da.jpg" class="rounded-lg shadow-lg" alt="Image 6">
     </a>
-    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_800/hugo/jcos.io/build-mg-gn-x/20190721_021908_jiiiah.jpg" class="m-1" data-lightbox="gallery" data-title="Image 6">
-        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_800/hugo/jcos.io/build-mg-gn-x/20190721_021908_jiiiah.jpg" class="rounded-lg shadow-lg" alt="Image 6">
+    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_800/hugo/jcos.io/build-mg-gn-x/20190721_021908_jiiiah.jpg" class="m-1" data-lightbox="gallery" data-title="Image 7">
+        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_800/hugo/jcos.io/build-mg-gn-x/20190721_021908_jiiiah.jpg" class="rounded-lg shadow-lg" alt="Image 7">
     </a>
 </div>
 
@@ -74,7 +74,7 @@ If you would also like to build this kit you can get it on Amazon with the link 
 
 <div class="flex justify-center">
     <a href="https://amzn.to/2PlQN5R">
-        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_500/hugo/jcos.io/build-mg-gn-x/20190720_230429_xymo3u" class="rounded-lg shadow-lg" alt="Model Kit: SD Gundam EX-Standard Gundam Deathscythe-Hell EW">
+        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_500/hugo/jcos.io/build-mg-gn-x/20190720_230429_xymo3u" class="rounded-lg shadow-lg" alt="Model Kit: MG GN-X">
     </a>
 </div>
 
