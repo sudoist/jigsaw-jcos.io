@@ -11,9 +11,9 @@ categories: [ anything-goes ]
 
 Not feeling good.
 
-Brains not working well.
+Brain’s not working well.
 
-Just laying on the sofa.
+Just lying on the sofa.
 
 Channel surfing until finding an interesting show.
 
