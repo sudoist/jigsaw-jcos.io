@@ -17,7 +17,7 @@ I’ll be trying to use this from now on.
 
 I haven’t really thought about what to write here.
 
-I just want to be able search myself correctly from Google results.
+I just want to be able to search myself correctly from Google results.
 
 Maybe next time I’ll land on the number one spot.
 
