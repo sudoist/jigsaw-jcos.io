@@ -3,47 +3,42 @@ extends: _layouts.post
 section: content
 title: "Reading: Vagrant Soldier Ares (COMPLETED)"
 date: 2025-03-01
-description: A fast-paced, action-packed manhwa set in a war-torn world, featuring dynamic battles and deep character conflicts. If you love historical warfare and mercenary stories, this is a must-read!
+description: A completed manhwa about war, mercenaries, and the friendships between them.
 cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/c_thumb,w_200,g_face/v1741183069/hugo/jcos.io/fdbxm5ooiov5pci2ajbz.jpg
 featured: false
 categories: [ reading, manhwa, favorites ]
 ---
 
-### Title: Vagrant Soldier Ares
-✍️ Author: Ryu Kum-chel
+**Author:** Ryu Kum-chel
 
-📅 Published: 2001–2007
+**Published:** 2001–2007
 
-📌 Status: Completed
+**Status:** Completed
 
-📜 Type: Manhwa – Read left to right
+**Type:** Manhwa – Read left to right
 
-## TL;DR
-A fast-paced, action-packed manhwa set in a war-torn world, featuring dynamic battles and deep character conflicts.
+### What's It About?
 
-If you love historical warfare and mercenary stories, this is a must-read!
+Ares is a young swordsman who joins a group of mercenaries while looking for the Red-Eyed Swordsman, the man responsible for his master's death.
 
-## Summary
+The story follows Ares and his companions as they get involved in wars between different nations.
 
-Ares follows the journey of a young warrior named Ares and his companions as they navigate the brutal world of mercenaries, war, and political intrigue.
+### My Thoughts
 
-Driven by a deep desire for vengeance, Ares seeks to track down the elusive Red-Eyed Swordsman, the man responsible for the death of his master.
+I think I found this through a Reddit recommendation while looking for something completed to read.
 
-Along the way, he becomes entangled in the conflicts of warring nations, forging bonds of friendship and rivalry while uncovering secrets that could change everything.
+I enjoyed the battles as much as the interactions between the characters during peacetime.
 
-## Notables
+The characters are likeable, and you actually care when some of the side characters die.
 
-- Strengths: Unique setting, intense battles, great character arcs
-- Weaknesses: Some art inconsistencies, pacing issues in later chapters
-- Best For: Fans of Vagabond & Berserk-style action with strategy
+For a military story with a lot of characters, it's surprisingly easy to tell them apart. There's also a sense of risk in the battles. Losing has consequences.
 
-## My Thoughts
+Some might find the art style unusual, but it didn't bother me. I found One Piece and Kaiji more unusual when I first started reading them.
 
-Recommended! A good read that will keep you wanting to know what's going to happen next.
+As for inconsistent art, I've read Hunter x Hunter. Haha.
 
-The characters are likeable, and you care when even some of the side characters them die.
+I liked the ending too.
 
-For a military story with lots of characters, you can easily pick them apart from one another.
+If you're looking for a completed manga or manhwa about war and mercenaries, give this one a try.
 
-> I avoided the point system because I am not a reviewer or a critic and this is mostly for fun.  
-> Wanted to share recommendations for people who want to try something else and completed.
+Recommended!
