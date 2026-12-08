@@ -17,7 +17,7 @@ The Gundam of Heero Yuy. It’s really cool but I like the Deathscythe more, per
 
 I wanted to start painting but currently still looking and learning from tutorials online.
 
-I’m not sure if this Endless Waltz batch of SD have all of the EW Gundams but it would be great to collect all.
+I’m not sure if this Endless Waltz batch of SD kits has all of the EW Gundams but it would be great to collect them all.
 
 <div class="columns-2 md:columns-3 gap-4 space-y-4">
     <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_800/hugo/jcos.io/build-sd-wing-gundam-ew/20190409_221035_kf2fbo.png" class="m-1" data-lightbox="gallery" data-title="Image 1">
