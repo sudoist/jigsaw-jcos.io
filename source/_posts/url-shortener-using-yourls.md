@@ -56,7 +56,9 @@ I’ve also read that getting your own domain for URL shortener is great for bra
 
 That’s cool if you’re into that thing. Branding, marketing and stuff.
 
-You can reach me on Twitter: url.jcos.io/twitter – https://twitter.com/sudoist or linkedin: url.jcos.io/linkedin – https://ph.linkedin.com/in/johncosio
+You could reach me on Twitter (@sudoist) back then, or on [LinkedIn](https://www.linkedin.com/in/johncosio/).
+
+> **December 2026 update:** My old Twitter account is no longer available due to inactivity. The shortened links are no longer active either.
 
 >*Update:*
 
