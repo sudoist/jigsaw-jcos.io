@@ -17,7 +17,7 @@ Funding is a big constraint, the prices of model kits here are expensive as hell
 
 Maybe I can get one every payday. Maybe…. or more….
 
-Anyway we have this Gundam Crossbones. He looks like a pirate, I’m not familiar with the story but he sure looks cool.
+Anyway we have this Crossbone Gundam. He looks like a pirate, I’m not familiar with the story but he sure looks cool.
 
 ### Building Process
 
