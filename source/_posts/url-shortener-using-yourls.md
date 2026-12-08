@@ -58,10 +58,10 @@ That’s cool if you’re into that thing. Branding, marketing and stuff.
 
 You could reach me on Twitter (@sudoist) back then, or on [LinkedIn](https://www.linkedin.com/in/johncosio/).
 
-> **December 2026 update:** My old Twitter account is no longer available due to inactivity. The shortened links are no longer active either.
-
 >*Update:*
 
 >As I’m moving to DigitalOcean and using jcos.io as primary domain, I think I won’t be needing to use a url shortener for now.
 
 >Added the original links and it really shortens stuff but I don’t even use twitter now so… Yeahhhh taking it down now.
+
+> **December 2026 update:** My old Twitter account is no longer available due to inactivity. The shortened links are no longer active either.
