@@ -29,7 +29,7 @@ categories: [ anything-goes ]
 
 ---
 > ### Aperture Science, Inc.
-> #### - GlaDOS
+> #### - GLaDOS
 > Another AI project.. The cake is a lie...
 
 ---
@@ -73,7 +73,7 @@ categories: [ anything-goes ]
 ---
 > ### Gazel Ministry
 > #### - Mass Driver Facility
-> Researcher on a nanomachine that can remove the genetic limiters placed on the world's population but has side effect that can turn people to mutants.
+> Researcher on a nanomachine that can remove the genetic limiters placed on the world's population but has a side effect that can turn people to mutants.
 
 ---
 > ### The Camerata

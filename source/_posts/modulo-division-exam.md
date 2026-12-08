@@ -54,7 +54,7 @@ I was pumped. It was a 4 stage exam, I likened to a game of DoTA.
 
 This is where the pressure is all. An important part where you know if you are at a disadvantage.
 
-First tower is a 30 minutes exam.
+First tower is a 30-minute exam.
 
 Man, I've been reading about React, Vue, Node and all that shit until now.
 
@@ -80,7 +80,7 @@ It only occurred to me after that I could have searched for the solution on my p
 
 He can't see me we're not using our cameras but yeah that doesn't sit right with me.
 
-This was my lose.
+This was my loss.
 
 ### Today:
 
@@ -88,7 +88,7 @@ I am still frustrated about modulo. After the exam I was trying to make it work.
 
 Got it to work but I think I won't be remembering it.
 
-Math and exams are not my strong suite.
+Math and exams are not my strong suit.
 
 Usually when in interviews I answer to "What is your weakness?": Math, Written Exams, Practical Exams.
 

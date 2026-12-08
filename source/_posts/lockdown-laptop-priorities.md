@@ -9,7 +9,7 @@ featured: false
 categories: [ anything-goes ]
 ---
 
-## I miss my desktop, my christmas gift to myself!
+## I miss my desktop, my Christmas gift to myself!
 ### Need to write on that some time later.
 
 During the announcement of a Community Quarantine or "Lockdown".
@@ -20,7 +20,7 @@ You know what comes to mind when I hear the term Lockdown?
 
 > Terran Ghosts, Siege Tanks, Carriers and Battlecruisers
 
-Okay I'm getting side tracked back to the topic, so I had to go back to our house with my parents and leave the place I'm renting.
+Okay I'm getting sidetracked back to the topic, so I had to go back to our house with my parents and leave the place I'm renting.
 
 I don't have much food and supplies. I thought it would suck to be stuck in there alone so when the rumors that there's going to be a community quarantine I packed my laptop and left.
 
@@ -28,7 +28,7 @@ Fast forward to present, A month and a half quarantined.
 
 It's back to my Asus again. My old trusty partner for almost 6 years.
 
-When I bought the new box last christmas I gave this to my parents, nice thing is that my good friend handed me down his old laptop.
+When I bought the new box last Christmas I gave this to my parents, nice thing is that my good friend handed me down his old laptop.
 
 > What I am using in typing this right now. Still works great with MX Linux.
 
@@ -40,9 +40,9 @@ Easy to use and loads Steam games without issues.
 
 It's all good but when it's running on older machines like my Asus, the limited resources are creeping out.
 
-Lack of RAM keeps slowing down the system and the Gnome also uses a lot of memory.
+Lack of RAM keeps slowing down the system and the GNOME also uses a lot of memory.
 
-When used with IDEs like Android Studio and PHP Storm a significant slowness is noticeable.
+When used with IDEs like Android Studio and PhpStorm a significant slowness is noticeable.
 
 Oh and on top of that, the fan broke. (Pics to upload later.)
 
@@ -52,7 +52,7 @@ So I realized that to remedy this lack of performance and the risk that this qua
 
 Maybe I can get a nice budget laptop.
 
-### Requirements is not so high.
+### Requirements are not so high.
 
 - Minimum 16GB RAM
 - Decent AMD processor for multitask and to be more cheaper.
@@ -80,7 +80,7 @@ Wow that introduction was longer than expected, sorry I kept rambling.
 - **Done** - Replaced Pop OS with MX Linux.
 - Max out the RAM to 12GB.
 - **Done** - Slap in the SSD as main drive.
-- **Done** - Replaced Jetbrains' IDEs for lighter Visual Studio Code.
+- **Done** - Replaced JetBrains' IDEs for lighter Visual Studio Code.
 
 #### Additional quality of life improvements that are nice to have
 
@@ -114,7 +114,7 @@ I'm surprised at the wallpaper I used that it looks good here.
 
 ## Conclusion
 
-Don't buy new laptop. Max out current one and extend it's life.
+Don't buy new laptop. Max out current one and extend its life.
 
 Sometimes I'm thinking that my laptop was sulking when I gave it to my parents but now we are back together.
 

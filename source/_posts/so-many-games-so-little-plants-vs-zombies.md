@@ -36,7 +36,7 @@ The core mechanics are simple but addictive:
 
 One of the best features is Survival Endless, where you try to last as many waves as possible.
 
-Some players have reached thousands of flags, but my personal best is 78 Flags!
+Some players have reached thousands of flags, but my personal best is 78 flags!
 
 ![Survival Endless](https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_500/hugo/jcos.io/survival-endless-e1472618660843_ld5udl.png)
 

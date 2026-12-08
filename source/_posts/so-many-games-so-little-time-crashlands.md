@@ -75,7 +75,7 @@ The story pacing feels just right, keeping things interesting while never draggi
 
 - Strengths: Engaging crafting and combat loop, hilarious dialogue, endless exploration
 - Weaknesses: Can get a bit grindy in later stages, no real challenge in combat after gearing up
-- Best For: Fans of Forager, and Stardew Valley who enjoy crafting-heavy gameplay with humor
+- Best For: Fans of Forager and Stardew Valley who enjoy crafting-heavy gameplay with humor
 
 ## My Thoughts
 

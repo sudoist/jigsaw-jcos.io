@@ -21,14 +21,14 @@ Doing some art in-game. Check it out.
 
 ![Spore Hydralisk](https://res.cloudinary.com/langitlupakintoncloud/image/upload/hugo/jcos.io/Zacrong-2_jibepp.png)
 
-My spore version of the Hydralisk.
+My Spore version of the Hydralisk.
 
-It kinda looks like a cuter imitation Hahaha
+It kinda looks like a cuter imitation. Hahaha
 
 ![Spore Quillboar](https://res.cloudinary.com/langitlupakintoncloud/image/upload/hugo/jcos.io/Rigwarl_ofuii7.png)
 
 I really like the Quillboar race from Warcraft and when playing DotA I used Rigwarl a lot.
 
-This is how he ended up in spore creature creator.
+This is how he ended up in Spore's creature creator.
 
 A little closer to how they really look.
