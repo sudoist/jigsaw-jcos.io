@@ -41,7 +41,7 @@ Sometime in the future I would like to paint this.
 
 Also I&#8217;ve recorded the editing, so I can post some speed edit videos.
 
-One more SD remaining from initial stocks (Might buy 1 last more).
+One more SD remaining from initial stocks (Might buy one more).
 
 Unicorn Phenex up next!
 
@@ -49,18 +49,3 @@ Unicorn Phenex up next!
 
 Saving the Magnum for last in this set.
 
----
-
-If you would also like to build this kit you can get it on Amazon with the link below.
-
-<div class="flex justify-center">
-    <a href="https://amzn.to/37C5ms0">
-        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_500/hugo/jcos.io/sinanju_b2b9fm.jpg" class="rounded-lg shadow-lg" alt="Model Kit: SD Gundam EX-Standard Sinanju">
-    </a>
-</div>
-
-#### [Model Kit: SD Gundam EX-Standard Sinanju](https://amzn.to/37C5ms0)
-
->*I don't get any commission from Amazon for purchases made through these links.*
-
->*Will probably set it up later.*
