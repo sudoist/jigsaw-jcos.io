@@ -9,11 +9,11 @@ featured: false
 categories: [ anything-goes ]
 ---
 
-### Good time to go to beach
+### Good time to go to the beach
 
 Was getting burnt out after a really hard project.
 
-I didn’t like beaches because it’s hot and I don’t know how to swim.
+I didn’t like beaches because they’re hot and I don’t know how to swim.
 
 Somehow when trying out surfing it was really fun.
 

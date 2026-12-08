@@ -13,9 +13,9 @@ categories: [ photography, travel, project ]
 
 Hello,
 
-Just sharing this photo here since it&#8217;s getting some traction in [Unsplash](https://unsplash.com/@jcosio).
+Just sharing this photo here since it&#8217;s getting some traction on [Unsplash](https://unsplash.com/@jcosio).
 
-This is one of my photos taken when I was travelling to Ilo Ilo last year.
+This is one of my photos taken when I was travelling to Iloilo last year.
 
 I was too lazy to write something about the trip with the other photos.
 

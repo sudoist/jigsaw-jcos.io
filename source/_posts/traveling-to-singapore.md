@@ -11,6 +11,6 @@ categories: [ travel ]
 
 First time traveling to another country.
 
-Skate parks! There wasn’t one at home and it cool to just sit there.
+Skate parks! There wasn’t one at home and it was cool to just sit there.
 
-Yeah… Lot’s of stuff to write here but I’m keeping this as placeholder for now.
+Yeah… Lots of stuff to write here but I’m keeping this as placeholder for now.

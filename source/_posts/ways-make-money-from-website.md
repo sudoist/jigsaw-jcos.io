@@ -17,35 +17,36 @@ We’ll be talking on ways to get some cash back from just having a website onli
 
 Regarding how much and how big or small you get, your mileage may vary.
 
-### Back on topic now, Here comes my list:
-Place advertisements
-This is a very common way to get some income, you only need to get an advertiser and place their ads on your website. Google Adsense is one of the most popular ad networks. You can also sell ad space for fixed amount per month.
+### Back on topic now, here comes my list:
 
-### 1. Affiliate Marketing
+### 1. Place advertisements
+This is a very common way to get some income, you only need to get an advertiser and place their ads on your website. Google AdSense is one of the most popular ad networks. You can also sell ad space for fixed amount per month.
+
+### 2. Affiliate Marketing
 “Affiliate marketing is a type of performance-based marketing in which a business rewards one or more affiliates for each visitor or customer brought by the affiliate’s own marketing efforts.”
 
 Is what shows up when you search for it while in my definition, you simply help a company sell their products then they give you a commission.
 
 This is done by placing ads or writing a review of a product and recommend it to customers.
 
-### 2. Sponsored Reviews
+### 3. Sponsored Reviews
 The same as Advertisements and Affiliate Marketing, you write a review for a company and you can charge before you do the writing.
 
 You will be writing some good reviews to convince people to buy your sponsor’s products.
 
-#### 3. Sell Products
+### 4. Sell Products
 Yes, this couldn’t be more obvious.
 
-You can setup an online shop or just present a single product you are focused on.
+You can set up an online shop or just present a single product you are focused on.
 
-### 4. Accept Tips/Donations
+### 5. Accept Tips/Donations
 Some people don’t really intend to do this but if they have done something really cool, others want to give something.
 
 I think you should provide something valuable like a really cool wallpaper, an amazing app for free or a website template to get people to send you money.
 
-These can come in the form of Paypal Donate buttons, “Buy me a beer”, “Support us”, “Give lunch money”.
+These can come in the form of PayPal Donate buttons, “Buy me a beer”, “Support us”, “Give lunch money”.
 
-###  5. Using it as a marketing tool
+### 6. Using it as a marketing tool
 Out of all the items in the list here, this is what worked for me.
 
 When I was looking for web development jobs sometime around 2013, I think having a website increased my chance to get hired.
