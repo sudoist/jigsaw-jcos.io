@@ -9,34 +9,25 @@ featured: false
 categories: [ gaming ]
 ---
 
-## TL;DR
+I started playing this after looking for something else to play besides Slay the Spire.
 
-I started playing Octopath Traveler: Champions of the Continent after wanting something new following my time with Slay the Spire.
+It's a single-player turn-based JRPG with a gacha system. The last mobile Square Enix game I played was Final Fantasy Brave Exvius (FFBE).
 
-It’s a single-player turn-based JRPG with classic mechanics, party building, and a gacha element that’s surprisingly fair.  
-Feels a bit like Final Fantasy Brave Exvius (FFBE), which was the last mobile Square Enix game I played.
+I've always liked playing healer and support roles. After reading about the healing, buff and debuff mechanics, I decided to give this one a try.
 
-I’ve always enjoyed playing healer or support roles, and from reviews I read beforehand, this game offers solid healing, buff, and debuff mechanics.
+### Gameplay
 
-Yes, it’s another mobile gacha game, but not overly greedy in my experience—you can do most of the game free-to-play.
+Controls are simple. Up, down, left and right.
 
-If you like JRPGs with flexible play sessions, give it a try!
+There's no bullshit energy system (huge plus).
 
-## Gameplay
+There are some time-gated features like towers, but I can farm EXP whenever I want.
 
-Controls are straightforward—just up, down, left, and right.
+Like Slay the Spire, I can play this semi-AFK.
 
-There’s no bullshit energy system (huge plus), though there are some time-gated features like towers and material generators (e.g., Burning Incense). These are acceptable for me.
+The game gets more interesting as you learn how the buffs, debuffs, break and boost mechanics work.
 
-Like Slay the Spire, battles are turn-based and can be played semi-AFK.
-
-The Boost system adds strategic depth, and the story is much better than I expected from a mobile title.
-
-Easy to get into, but it gets more interesting once you unlock buffs, debuffs, and keepers, etc.
-
----
-
-#### Screenshots
+### Screenshots
 
 <div class="columns-2 md:columns-3 gap-4 space-y-4">
     <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735520/hugo/jcos.io/cotc/c2y5r1foudx4awa1xh0b.jpg" class="m-1" data-lightbox="gallery" data-title="Image 1">
@@ -61,7 +52,7 @@ Easy to get into, but it gets more interesting once you unlock buffs, debuffs, a
 
 ---
 
-#### Gameplay: Hell EXP farming spot in **The Bridge Beyond**
+### Gameplay: Hell EXP farming spot in **The Bridge Beyond**
 
 <div class="columns-1 md:columns-2 gap-4 space-y-4">
 
@@ -70,47 +61,28 @@ Easy to get into, but it gets more interesting once you unlock buffs, debuffs, a
     </div>  
 </div>
 
-## Story
+### Story
 
-I usually skip mobile game stories, but Champions of the Continent is an exception.
+I usually skip stories in mobile games, but not in this one.
 
-My favorite so far is Auguste from Master of Fame.  
-The arc unexpectedly went dark when he killed an actress during a rehearsal scene involving choking—a moment I didn’t see coming.
+My favorite so far is Auguste from Master of Fame.
 
-## Progression
+I wasn't expecting the story to get that dark, especially during the rehearsal scene.
+
+### Progression
 
 ![Single player reminder](https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735534/hugo/jcos.io/cotc/rosee3d4h29bv29h3saz.jpg)
 
-Rubies (premium currency) are scarce, but early game pulls are enough to get you started.
+Rubies are scarce, but you get enough early on to get started.
 
-Even 4-star units can carry you through the first few story arcs, though difficulty spikes hit hard in the final Bestower of All chapters.
+Even 4-star units can get you through the early parts of the story. The difficulty does pick up quite a bit towards the end of Bestower of All.
 
-Resource management is important—checking guides can help optimize your units.
+I don't follow meta or tier lists that much. It's a single-player game, so I mostly pull for characters I like.
 
-I don’t follow meta or tier lists since it’s single-player—just pulling for characters I like.
-
-Overall, it feels fair: save your Rubies for either meta picks or personal favorites.
-
-## Notables
-
-#### Strengths: 
-  - Free-to-play friendly
-  - No energy system (farm EXP anytime)
-  - Lots of characters and team compositions
-
-#### Weaknesses:
-  - Live service risk—could shut down like FFBE
-  - Post-story slowdown after finishing Bestower of All 
-
-## My Thoughts
-
-This was my entry point into the Octopath Traveler series, and I’ve enjoyed it enough to grab both mainline games on sale.
-
-A great choice if you want a new JRPG to sink into without feeling pressured by competitive play.
+This was also my introduction to the Octopath Traveler series. I ended up buying both mainline games on sale.
 
 ![Octopath Traveler Steam sale](https://res.cloudinary.com/langitlupakintoncloud/image/upload/c_thumb,w_200,g_face/v1754740451/hugo/jcos.io/cotc/s5q1sew3evcamdhwwk7f.jpg)
 
-May the sacred flame guide you.
+Recommended!
 
-> I avoided the point system because I am not a reviewer or a critic and this is mostly for fun.  
-> Wanted to share recommendations for people who want to try something new.
+May the sacred flame guide you.
