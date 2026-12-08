@@ -21,9 +21,6 @@ I was too lazy to write something about the trip with the other photos.
 
 Feels good to see this being used by other people.
 
-### Please do check out Anita's:
-#### [45 Of The Most Stunning Paradises Around The World](https://anitahendrieka.com/45-of-the-most-stunning-paradises-around-the-world)
-
 Maybe I'll try to add some more blogs that use my photos.
 
 Happy travelling!
