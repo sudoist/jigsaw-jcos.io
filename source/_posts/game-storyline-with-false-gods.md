@@ -3,7 +3,7 @@ extends: _layouts.post
 section: content
 title: Game storyline with false gods
 date: 2016-02-05
-description: The game storyline involves a God like figure at the beginning then ends up to be the main antagonist or false at the end.
+description: The game storyline involves a God-like figure at the beginning then ends up to be the main antagonist or false at the end.
 cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_800/hugo/jcos.io/The_Lucavi_yuhqfy.jpg
 featured: false
 categories: [ gaming ]
@@ -11,15 +11,15 @@ categories: [ gaming ]
 
 Hey there, I noticed this trend with some of the games I played recently and from some time ago.
 
-The game storyline involves a God like figure at the beginning then ends up to be the main antagonist or false at the end.
+The game storyline involves a God-like figure at the beginning then ends up to be the main antagonist or false at the end.
 
-Spoiler Alert: Some games only reveals this when on the last boss or at the later parts of the game.
+Spoiler Alert: Some games only reveal this when on the last boss or at the later parts of the game.
 
-The latest game that I’m currently playing is Path of Exile, I wanted to play some Action Role Playing Games after I finished the Star Craft 2: Legacy of the Void story.
+The latest game that I’m currently playing is Path of Exile, I wanted to play some Action Role Playing Games after I finished the StarCraft 2: Legacy of the Void story.
 
 Just played coop and single player. I suck big time with playing against other humans.
 
-I feel that I’m really getting old, my reaction time has slowed down a lot in games like Star Craft where there are so many things happening.
+I feel that I’m really getting old, my reaction time has slowed down a lot in games like StarCraft where there are so many things happening.
 
 ### Recent games with this example
 
@@ -49,13 +49,13 @@ I feel that I’m really getting old, my reaction time has slowed down a lot in 
 
      In Alundra, the main antagonist is Melzas. He was worshipped by the people in town and was praying to him. Their prayers gives him powers and the village priest also helps him to deceive the people to worship him.
 
-     Well, in Star Craft there was this Xel’Naga the Protoss believed to be helping them but in the end it was Amon. Also the last boss of the game.
+     Well, in StarCraft there was this Xel’Naga the Protoss believed to be helping them but in the end it was Amon. Also the last boss of the game.
    </p>
 </details>
 
 Some games on the top of my head are Warcraft, Final Fantasy Tactics, Alundra, Final Fantasy 7, Terranigma. Xenogears. Valkyrie Profile. Well I could be wrong with these, will need to play them again and will add more.
 
-I’m just sure about Alundra, Tactics, Path of Exile, Warcraft and Star Craft
+I’m just sure about Alundra, Tactics, Path of Exile, Warcraft and StarCraft
 
 Think I missed some of your favorites?
 
