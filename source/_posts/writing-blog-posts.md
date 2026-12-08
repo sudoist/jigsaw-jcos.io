@@ -9,13 +9,13 @@ featured: false
 categories: [ anything-goes ]
 ---
 
-When I started setting up my websites on [wordpress.com](http://wordpress.com/) and [blogspot.com](http://blogspot.com/) I have one goal in mind.
+When I started setting up my websites on [wordpress.com](http://wordpress.com/) and [blogspot.com](http://blogspot.com/) I had one goal in mind.
 
 ### To earn some extra MONEY.
 
 Yup that is correct, after reading so many articles, guides and tutorials on writing blog posts and making money from your blog; I decided to give it a try.
 
-The problem is after having signing up with those blogging services and customizing how your site looks, you don’t have anything on it.
+The problem is after signing up with those blogging services and customizing how your site looks, you don’t have anything on it.
 
 I find it hard to write something about anything.
 
@@ -47,7 +47,7 @@ So here is where “Sucking Is the First Step to Being Sorta Good at Something�
 
 I can now write short and whatever posts.
 
-It doesn’t have to be very good, it just have to be published.
+It doesn’t have to be very good, it just has to be published.
 
 Like prototyping and agile in programming, you get the product out and then you improve it based on customer feedback but in writing… maybe experience….
 
@@ -79,7 +79,7 @@ Make something to show that you can.
 
 My goal now is to flood this site with blog posts and make jcos.io show up in Google’s number 1 spot when searching John Cosio.
 
-What will being on number 1 do? I don’t know, I just me to want to be there.
+What will being on number 1 do? I don’t know, I just want to be there.
 
 Maybe I can say that I’m an expert at SEO too.
 
