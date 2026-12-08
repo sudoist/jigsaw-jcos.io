@@ -29,23 +29,7 @@ Practicing adding glowing things to eyes and the scythe.
 
 I got some more posts coming up. Cleaning up the Gundam Crossbones and working on the SD Sinanju.
 
-Still 2 more SD then moving on to my MG kit or get some HG for practice.
-
----
-
-If you would also like to build this kit you can get it on Amazon with the link below.
-
-<div class="flex justify-center">
-    <a href="https://amzn.to/2P5csyL">
-        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_500/hugo/jcos.io/gimp-sd-deathscythe-ew/20190406_134725_isgzrg.jpg" class="rounded-lg shadow-lg" alt="Model Kit: SD Gundam EX-Standard Sinanju">
-    </a>
-</div>
-
-#### [Model Kit: SD Gundam EX-Standard Gundam Deathscythe-Hell EW](https://amzn.to/2P5csyL)
-
->*I don't get any commission from Amazon for purchases made through these links.*
-
->*Will probably set it up later.*
+Still 2 more SDs then moving on to my MG kit or get some HG for practice.
 
 ---
 
