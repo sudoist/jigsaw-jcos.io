@@ -9,7 +9,7 @@ featured: false
 categories: [ gunpla ]
 ---
 
-#### Model Kit: [SD Gundam EX-Standard Wing Gundam Zero EW](#)
+#### Model Kit: SD Gundam EX-Standard Wing Gundam Zero EW
 
 So after looking around on how to paint and what best way to do this, I ended up coloring and working on this using my computer.
 
@@ -23,7 +23,7 @@ This is the previous SD we built – [Wing Gundam EW](/posts/build-complete-wing
 
 ![After Edit](https://res.cloudinary.com/langitlupakintoncloud/image/upload/hugo/jcos.io/wing-p2_z9hazr.png)
 
-Cleaned up some nubs, changes colors and a lot more easier done.
+Cleaned up some nubs, changed colors and a lot easier done.
 
 Pros of using computer
 
@@ -35,7 +35,7 @@ Pros of using computer
 Cons
 
 - Can’t really display the finished product since only digital
-- Sometimes it’s hard to use mouse with drawings
+- Sometimes it’s hard to use a mouse with drawings
 - That’s all I can think for now
 
 ---
