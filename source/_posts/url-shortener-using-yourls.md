@@ -58,7 +58,7 @@ That’s cool if you’re into that thing. Branding, marketing and stuff.
 
 You could reach me on Twitter (@sudoist) back then, or on [LinkedIn](https://www.linkedin.com/in/johncosio/).
 
->*Update:*
+>*May 2019 update:*
 
 >As I’m moving to DigitalOcean and using jcos.io as primary domain, I think I won’t be needing to use a url shortener for now.
 
