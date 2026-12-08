@@ -49,7 +49,7 @@ Of course.
 
 Even if AI doesn't completely replace developers, a company might not need as many developers as it did before.
 
-As someone who does freelance development, I also have to consider that clients might expect more work for the same amount of money, or the same work for less money.
+I also have to consider that my freelance clients might expect more work for the same amount of money, or the same work for less money.
 
 I don't think adapting guarantees that you'll keep your job. But I don't see how refusing to adapt helps either.
 
