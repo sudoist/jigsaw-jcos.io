@@ -1,141 +1,113 @@
 ---
 extends: _layouts.post
 section: content
-title: How to Use AWS S3 or DigitalOcean Spaces for WordPress Media (No Plugin Needed)
+title: Uploading WordPress Media to DigitalOcean Spaces
 date: 2025-03-19
-description: A quick guide to using S3 or Spaces as a media library in WordPress.
+description: How I handled media uploads to DigitalOcean Spaces for a headless WordPress project.
 cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1742379859/hugo/jcos.io/jj4w4nfq5fbjqdmd4o93.png
 featured: true
 categories: [ dev ]
 ---
 
-## Introduction
+I sometimes use WordPress when I need a quick CMS with a ready-to-use API.
 
-As Jamstack grows in popularity, a headless WordPress setup is becoming a viable option for developers who need an out-of-the-box API.
+I used this setup for an LMS I built using Laravel and Livewire. WordPress was just there to manage the content, and I used [Bedrock](https://roots.io/bedrock/) for the installation.
 
-Personally, I use this setup when I just want a quick, ready-to-go API.
+One thing I wanted was to keep the uploaded media files separate from the WordPress server. It makes backups and server migrations easier.
 
-WordPress is solid at its core, but I’ve always disliked relying on plugins—especially those that lock basic features behind **"PRO"** versions.
+I used to use [WP Offload Media](https://deliciousbrains.com/wp-offload-media/pricing/) for this, but the pricing is too high for my taste.
 
-For a simple CMS with an API, this is a setup worth considering.
+So I did it myself.
 
-## Set up
+### Before You Use This
 
-You'll need a working WordPress install with access to functions.php.
+This was intended for a headless WordPress setup. I didn't need WordPress to generate thumbnails or different image sizes.
 
-This works with both:
+You could also put this code in your own WordPress plugin. I just added it to functions.php since that's all I needed for this project.
 
-- [Regular WordPress installs](https://wordpress.org/download/)
-- [Bedrock](https://roots.io/bedrock/)
+### Setup
 
-## Guide
+Install the AWS SDK in your Bedrock project:
 
-1. Add this code to functions.php
-
-#### functions.php
-
+```bash
+composer require aws/aws-sdk-php
 ```
-// Update upload directory
-add_filter('upload_dir', function ($upload) {
-    $upload['basedir'] = ''; // Clear the local directory path
-    $upload['baseurl'] = 'YOUR_S3_SPACES_ENDPOINT' . '/' . 'YOUR_S3_SPACES_BUCKET_NAME'; // Set the base URL to your bucket
+
+Configure these environment variables in Bedrock:
+
+```dotenv
+SPACES_BUCKET=
+SPACES_KEY=
+SPACES_SECRET=
+SPACES_REGION=
+SPACES_ENDPOINT=
+SPACES_PUBLIC_URL=
+```
+
+The endpoint is the regional Spaces endpoint, while the public URL is the URL of your bucket. This example assumes the uploaded media is intended to be public.
+
+### functions.php
+
+Here's an adapted version of the upload hook. It keeps the local file available for WordPress processing and changes the attachment URL to point to Spaces.
+
+```php
+add_filter('wp_handle_upload', function ($upload) {
+    try {
+        $bucket = \Roots\env('SPACES_BUCKET');
+        $client = new \Aws\S3\S3Client([
+            'version' => 'latest',
+            'region' => \Roots\env('SPACES_REGION'),
+            'endpoint' => \Roots\env('SPACES_ENDPOINT'),
+            'credentials' => [
+                'key' => \Roots\env('SPACES_KEY'),
+                'secret' => \Roots\env('SPACES_SECRET'),
+            ],
+        ]);
+
+        $directory = wp_get_upload_dir();
+        $relativePath = ltrim(
+            substr($upload['file'], strlen($directory['basedir'])),
+            '/'
+        );
+        $key = 'media/' . $relativePath;
+
+        $client->putObject([
+            'Bucket' => $bucket,
+            'Key' => $key,
+            'SourceFile' => $upload['file'],
+            'ContentType' => $upload['type'],
+            'ACL' => 'public-read',
+        ]);
+    } catch (\Exception $e) {
+        error_log('Spaces upload failed: ' . $e->getMessage());
+    }
+
     return $upload;
 });
 
-add_filter('wp_handle_upload', function ($upload) {
-    // DigitalOcean Spaces or AWS S3 credentials
-    $bucket = 'YOUR_S3_SPACES_BUCKET_NAME';
-    $key = 'YOUR_S3_SPACES_ACCESS_KEY';
-    $secret = 'YOUR_S3_SPACES_ACCESS_SECRET';
-    $region = 'YOUR_S3_SPACES_REGION';
-    $endpoint = 'YOUR_S3_SPACES_ENDPOINT';
-
-    // Create an S3 client
-    $s3Client = new S3Client([
-        'version' => 'latest',
-        'region' => $region,
-        'endpoint' => $endpoint,
-        'credentials' => [
-            'key' => $key,
-            'secret' => $secret,
-        ],
-    ]);
-
-    // Prepare the file for upload
-    $filePath = $upload['file'];
-
-    $fileName = 'YOUR_S3_SPACES_PATH' . '/' . basename($filePath);
-
-    try {
-        // Upload the file
-        $result = $s3Client->putObject([
-            'Bucket' => $bucket,
-            'Key' => $fileName,
-            'SourceFile' => $filePath,
-            'ACL' => public-read, // Use the determined ACL, public for now
-        ]);
-
-        $fileType = $upload['type'];
-
-        // Delete the local file after confirming S3 upload
-        unlink($upload['file']);
-
-        // Return the new file info
-        return [
-            'file' => $result['ObjectURL'], // URL of the uploaded file
-            'url' => $result['ObjectURL'],  // URL of the uploaded file
-            'type' => $fileType,       // Keep the original file type
-        ];
-    } catch (AwsException $e) {
-        // Handle upload error
-        error_log($e->getMessage());
-
-        return $upload; // Return original upload data to avoid breaking the upload process
+add_filter('wp_get_attachment_url', function ($url, $attachmentId) {
+    $path = get_post_meta($attachmentId, '_wp_attached_file', true);
+    if (!$path || !\Roots\env('SPACES_PUBLIC_URL')) {
+        return $url;
     }
-});
+
+    // Only use the remote URL for attachments explicitly marked as offloaded.
+    $remote = get_post_meta($attachmentId, '_spaces_url', true);
+
+    return $remote ?: $url;
+}, 10, 2);
 ```
 
-> This setup works for both Amazon S3 and DigitalOcean Spaces.
+The upload hook above is only the upload portion of the integration. To serve the remote URL reliably, the attachment creation step must save the successful upload's public URL in the `_spaces_url` attachment metadata. Do not set that metadata when an upload fails.
 
-2. Use Environment Variables (Optional, But Recommended)
+This example does not implement that attachment bookkeeping, thumbnail synchronization, remote deletion, or local file cleanup. It is not a complete drop-in replacement for a media offloading plugin.
 
-For better security, replace hardcoded credentials with environment variables:
+**December 2026 update:** I've revised the example to avoid deleting the local file while WordPress is still processing it. This revised snippet has not been retested against the original LMS. The original project used a headless setup where I only needed the original media files.
 
-#### functions.php
+If you need full media library support or automatic local cleanup, you'll need to handle those separately.
 
-```
-add_filter('wp_handle_upload', function ($upload) {
-    // DigitalOcean Spaces or AWS S3 credentials
-    $bucket = $_SERVER['YOUR_S3_SPACES_BUCKET_NAME'];
-    $key = $_SERVER['YOUR_S3_SPACES_ACCESS_KEY'];
-    $secret = $_SERVER['YOUR_S3_SPACES_ACCESS_SECRET'];
-    $region = $_SERVER['YOUR_S3_SPACES_REGION'];
-    $endpoint = $_SERVER['YOUR_S3_SPACES_ENDPOINT'];
-    
-    ...
-```
-
-If you're using a .env setup like [Bedrock](https://roots.io/bedrock/), you can reference credentials like this:
-
-```
-$_SERVER['YOUR_S3_SPACES_ENV_VARIABLE']
-```
-
-And that's it! Your WordPress uploads will now be stored in the cloud instead of your local server.
-
-## Why not just use the wp-uploads in your local install?
-
-Two main reasons:
-
-1. Easier Server Migrations & Backups – No need to manually transfer bulky media files when changing hosts.
-2. No Need for Expensive Plugins – I used to use [WP Offload Media](https://deliciousbrains.com/wp-offload-media/pricing/), but their pricing is way too high for my taste.
-
-Instead, you can just copy this code and save some cash.
-
-Or, if you still feel like spending, you can [support me](/support/) and buy my ["Buyer's Remorse"](/support/) package (starting at just $1).
-
-> Thanks for reading! If you run into any issues, drop a comment.
+Or, if you still feel like spending, you can [support me](/support/) and buy my ["Buyer's Remorse"](/support/) package.
 
 P.S. Yeah, I know the featured image is a bit pixelated, but oh well.
 
-Hope this helps—bye!
+Bye!
