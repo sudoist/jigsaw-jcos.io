@@ -4,6 +4,7 @@ section: content
 title: Playing the Trigun Opening
 date: 2026-12-10
 description: Remembering Trigun and learning to play its opening on guitar.
+cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1797089540/hugo/jcos.io/e1ycnsmrgsvjgjyy0ivi.webp
 featured: false
 categories: [ anything-goes ]
 ---
