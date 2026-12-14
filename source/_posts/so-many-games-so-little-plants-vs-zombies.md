@@ -3,66 +3,36 @@ extends: _layouts.post
 section: content
 title: "So many games, so little time: Plants vs Zombies"
 date: 2015-10-14
-description: A highly addictive and fun tower defense game where you strategically place plants to fend off waves of zombies.
+description: Quick summary and review of Plants vs Zombies.
 cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_800/hugo/jcos.io/loading_q37xyj.png
 featured: false
 categories: [ gaming ]
 ---
 
-## TL;DR
+Hello, I’ve decided to write about games I’ve played. Sort of a review but not in-depth. There are many other sites that focus on that.
 
-A highly addictive and fun tower defense game where you strategically place plants to fend off waves of zombies.
+This time we’ll be talking about Plants vs Zombies.
 
-The Survival Endless mode keeps you coming back, and the Zen Garden adds a chill collecting aspect.
+It came out around 2009 when I was still in college. Some of my friends introduced me to it.
 
-A must-play classic!
+At first I found it weird. Usual tower defense games have the camera positioned on top, but this is like playing Mario and other side-scrolling games. Before I knew it, I was playing for more than 8 hours straight in story mode.
 
-## First Impressions
-
-I first played Plants vs. Zombies back in 2009 when some friends introduced me to it.
-
-At first, I found it a bit strange—most tower defense games use a top-down perspective, but this one plays more like a side-scroller.
-
-Before I knew it, I had spent over 8 hours straight in story mode.
-
-## Gameplay
-
-The core mechanics are simple but addictive:
-
-- Place different types of plants to stop zombies from reaching your house.
-- Each plant has unique abilities, from Peashooters that fire at zombies to Wall-nuts that act as barriers.
-- Zombies also come in different types, requiring strategy to counter them effectively.
-- The game gradually increases difficulty, keeping things fresh and engaging.
-
-One of the best features is Survival Endless, where you try to last as many waves as possible.
-
-Some players have reached thousands of flags, but my personal best is 78 flags!
+Gameplay is simple. The plants are there on the lawn to stop the zombies from coming into your house and eating your brains. Just place plants in each lane to survive the zombie waves.
 
 ![Survival Endless](https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_500/hugo/jcos.io/survival-endless-e1472618660843_ld5udl.png)
 
-## Story
+I think the main feature that makes this game so addictive is the Survival Endless mini-game.
 
-The story is minimal but charming: zombies are invading your house, and you must use your plant army to stop them.
-
-Along the way, you encounter Crazy Dave, who adds humor and offers useful items.
-
-The quirky, lighthearted theme makes the game even more enjoyable.
-
-## Notables
-
-- Survival Endless mode keeps the game engaging long after finishing the main campaign.
-- Simple mechanics, deep strategy—easy to learn but challenging to master.
-- Charming art and humor make it fun for all ages.
-- Zen Garden mode lets you collect and care for plants, offering a relaxing break from the action.
+The goal is to survive as many rounds as possible and to think of different setups of plants to last that long. I’ve seen some do thousands but my highest is only 78 flags. 😀
 
 ![Zen Garden](https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_500/hugo/jcos.io/zen-garden-e1472618492223_eprrop.png)
 
-## My Thoughts
+There is the Zen Garden mode where you can collect the plants in the game, water them and grow them, then just watch them move around.
 
-Plants vs. Zombies is one of those games that never gets old.
+Overall, a fun and highly replayable game to keep you entertained and busy for hours.
 
-Whether you're a casual player or a completionist aiming for high survival scores, there's something for everyone.
+You can also share your highest survival scores and strategies with friends.
 
-It's highly replayable, entertaining, and still holds up even years after its release.
+That’s all for now.
 
-If you haven't played it yet, give it a shot!
+See you guys again, bye!
