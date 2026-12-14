@@ -9,81 +9,62 @@ featured: false
 categories: [ gaming ]
 ---
 
-## TL;DR
+Hey there! Just finished [Crashlands](https://store.steampowered.com/app/391730/Crashlands/). I really enjoyed every session and lost some sleep. Just one more recipeee!!!
 
-Crashlands is a fun and addictive crafting RPG with a quirky story and entertaining characters.
-
-The gameplay revolves around gathering materials, crafting gear, and battling creatures across an alien world.
-
-While it can get a little grindy, it never feels like a chore.
-
-The humor, pacing, and engaging mechanics make it a great pick, especially on sale.
-
-Highly recommended!
-
-## First Impressions
-
-Hey there! Just finished [Crashlands](https://store.steampowered.com/app/391730/Crashlands/), and wow—I lost some sleep over this one. Just one more recipeee!!!
-
-Originally released in 2016, I was late to the party, but no worries—I still had a blast playing it. It went on sale on Steam and Google Play, so I grabbed the Android version since I figured I’d play it more often (plus, it was cheaper!).
+Crashlands was released in 2016. I was pretty late to the party but no worries, still got to play it. It went on sale some time ago on Steam and Google Play, so I went with the Android version since I thought I might be able to play that more often (also cheaper).
 
 ## Gameplay
 
-#### Crafting & Combat Fun
+The game focuses on crafting and battles to get items needed for crafting. Seems really simple but there is a lot to it.
 
-At its core, [Crashlands](https://store.steampowered.com/app/391730/Crashlands/) is all about crafting and battling to gather materials for more crafting—seems simple, but there’s a lot more depth to it.
+In the later stages, the game could get a little grindy but not to the point that it feels like a slog.
 
-Later stages can get a bit grindy, but never to the point where it feels like a slog.
-
-There’s always something to do—crafting weapons, furniture, and more, all while exploring a massive alien world.
-
-#### A few gameplay recordings
-
-<div class="columns-1 md:columns-2 gap-4 space-y-4">
-    <div class="aspect-w-16 aspect-h-9">
-        <iframe width="400" height="300" src="https://www.youtube.com/embed/ugTI2N5n0t8" frameborder="0" allowfullscreen></iframe>
-    </div>
-
-    <div class="aspect-w-16 aspect-h-9">
-        <iframe width="400" height="300" src="https://www.youtube.com/embed/QBBIgLBeeOI" frameborder="0" allowfullscreen></iframe>
-    </div>
-
-    <div class="aspect-w-16 aspect-h-9">
-        <iframe width="400" height="300" src="https://www.youtube.com/embed/IeNGoiNgrrY" frameborder="0" allowfullscreen></iframe>
-    </div>
-
-    <div class="aspect-w-16 aspect-h-9">
-        <iframe width="400" height="300" src="https://www.youtube.com/embed/TGDv-ecsV7g" frameborder="0" allowfullscreen></iframe>
-    </div>   
-</div>
-
-> Unfortunately, these recordings didn’t capture the game’s audio, but they still showcase the gameplay well!
+There are lots of things to do in the game. Craft stuff, craft weapons, furniture and more.
 
 ## Story
 
-#### A Quirky Space Adventure
+The main character is Flux Dabes. She's a she, but it was in the middle of the game when I realized that.
 
-You play as Flux Dabes, a shipping expert (who, fun fact, is actually a she! Took me half the game to realize that, lol).
+Bet she's hot under that infinisuit. She is a shipping expert and the story mostly revolves around delivering the packages.
 
-Her mission? Deliver packages. Sounds simple, but things go sideways fast.
+Another important character is Juicebox, the robot that always follows you around. Juicebox's dialogue is entertaining and hilarious.
 
-Then there’s Juicebox, your robot companion, who constantly follows you around, delivering hilarious dialogue throughout the game.
+I also like the pacing of the story. Feels about right.
 
-The story pacing feels just right, keeping things interesting while never dragging on too long.
+## TL;DR
 
-## Notables
+If you're thinking about playing a new game with a great, fun story that can keep you entertained for hours, get this game. Even better when it's on sale, but it's worth it. There are also some achievements and perks across other [Butterscotch Shenanigans](https://www.bscotch.net/) games.
 
-- Strengths: Engaging crafting and combat loop, hilarious dialogue, endless exploration
-- Weaknesses: Can get a bit grindy in later stages, no real challenge in combat after gearing up
-- Best For: Fans of Forager and Stardew Valley who enjoy crafting-heavy gameplay with humor
+There's also a nice story of how they started working on Crashlands.
 
-## My Thoughts
+Thinking of adding gameplay videos here or in another post.
 
-Yes! If you’re looking for a fun, story-driven game that’ll keep you entertained for hours, [Crashlands](https://store.steampowered.com/app/391730/Crashlands/) is worth every penny—especially if you catch it on sale.
+That's all for now.
 
-There are also some cool perks and achievements if you play other [Butterscotch Shenanigans](https://www.bscotch.net/) games.
+Until next game, bye!
 
-Fun fact: [Crashlands](https://store.steampowered.com/app/391730/Crashlands/) has a great dev backstory—definitely worth checking out how it came to be.
+---
 
-> I avoided the point system because I am not a reviewer or a critic and this is mostly for fun.  
-> Wanted to share recommendations for people who want to try something new.
+### Update: December 2026
+
+I recently saw the trailer for Crashlands 2. Nice to see that they made a sequel.
+
+What I remember enjoying about Crashlands was the humor and how easy it was to get into crafting. It felt a bit like Harvest Moon early on, then gradually turned into a combat-heavy game.
+
+It's like a cartoon version of Warframe. Farm materials, craft better equipment, kill stronger enemies, repeat.
+
+The combat was challenging enough to make getting better equipment feel rewarding.
+
+The problem, as with most games like this, is that you spend so much time farming to become stronger, but once you're strong enough, the game starts getting boring. Haha.
+
+Would I still recommend Crashlands today? Sure.
+
+I've also put together some of my old gameplay recordings from 2018.
+
+<div class="aspect-w-16 aspect-h-9">
+    <iframe width="600" height="338" src="https://www.youtube.com/embed/-jt3tBPbHJI" frameborder="0" allowfullscreen></iframe>
+</div>
+
+I haven't played the sequel yet. Maybe when I have more time.
+
+So many games, so little time.
