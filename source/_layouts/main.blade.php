@@ -26,10 +26,7 @@
         <link href="/blog/feed.atom" type="application/atom+xml" rel="alternate" title="{{ $page->siteName }} Atom Feed">
 
         @if ($page->production)
-            <!-- Insert analytics code here -->
-
-            <!-- 100% privacy-first analytics -->
-            <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+            <script defer src="https://insights.tigasoft.dev/tracker.js" data-site="bc2a0404-116b-449f-90d5-bb11ca4d76f4"></script>
         @endif
 
         <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
