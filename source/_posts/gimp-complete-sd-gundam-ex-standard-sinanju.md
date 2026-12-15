@@ -49,3 +49,8 @@ Unicorn Phenex up next!
 
 Saving the Magnum for last in this set.
 
+---
+
+### Update: December 2026
+
+Finally got around to posting the [speed edit](/posts/speed-edit-sd-gundam-sinanju/).
