@@ -30,23 +30,23 @@ The game gets more interesting as you learn how the buffs, debuffs, break and bo
 ### Screenshots
 
 <div class="columns-2 md:columns-3 gap-4 space-y-4">
-    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735520/hugo/jcos.io/cotc/c2y5r1foudx4awa1xh0b.jpg" class="m-1" data-lightbox="gallery" data-title="Image 1">
-        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735520/hugo/jcos.io/cotc/c2y5r1foudx4awa1xh0b.jpg" class="rounded-lg shadow-lg" alt="Image 1">
+    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735520/hugo/jcos.io/cotc/c2y5r1foudx4awa1xh0b.jpg" class="m-1" data-lightbox="gallery" data-title="Octopath Traveler: Champions of the Continent screenshot 1">
+        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735520/hugo/jcos.io/cotc/c2y5r1foudx4awa1xh0b.jpg" class="rounded-lg shadow-lg" alt="Octopath Traveler: Champions of the Continent screenshot 1">
     </a>
-    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735546/hugo/jcos.io/cotc/yaifmwna2rvsziilbne3.jpg" class="m-1" data-lightbox="gallery" data-title="Image 1">
-        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735546/hugo/jcos.io/cotc/yaifmwna2rvsziilbne3.jpg" class="rounded-lg shadow-lg" alt="Image 1">
+    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735546/hugo/jcos.io/cotc/yaifmwna2rvsziilbne3.jpg" class="m-1" data-lightbox="gallery" data-title="Octopath Traveler: Champions of the Continent screenshot 2">
+        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735546/hugo/jcos.io/cotc/yaifmwna2rvsziilbne3.jpg" class="rounded-lg shadow-lg" alt="Octopath Traveler: Champions of the Continent screenshot 2">
     </a>
-    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735538/hugo/jcos.io/cotc/ft4b2newtuufbs2xixbh.jpg" class="m-1" data-lightbox="gallery" data-title="Image 1">
-        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735538/hugo/jcos.io/cotc/ft4b2newtuufbs2xixbh.jpg" class="rounded-lg shadow-lg" alt="Image 1">
+    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735538/hugo/jcos.io/cotc/ft4b2newtuufbs2xixbh.jpg" class="m-1" data-lightbox="gallery" data-title="Octopath Traveler: Champions of the Continent screenshot 3">
+        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735538/hugo/jcos.io/cotc/ft4b2newtuufbs2xixbh.jpg" class="rounded-lg shadow-lg" alt="Octopath Traveler: Champions of the Continent screenshot 3">
     </a>
-    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735577/hugo/jcos.io/cotc/wfxv9excpblgtwmkiekz.jpg" class="m-1" data-lightbox="gallery" data-title="Image 1">
-        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735577/hugo/jcos.io/cotc/wfxv9excpblgtwmkiekz.jpg" class="rounded-lg shadow-lg" alt="Image 1">
+    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735577/hugo/jcos.io/cotc/wfxv9excpblgtwmkiekz.jpg" class="m-1" data-lightbox="gallery" data-title="Octopath Traveler: Champions of the Continent screenshot 4">
+        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735577/hugo/jcos.io/cotc/wfxv9excpblgtwmkiekz.jpg" class="rounded-lg shadow-lg" alt="Octopath Traveler: Champions of the Continent screenshot 4">
     </a>
-    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735526/hugo/jcos.io/cotc/yfixz0m9wugdhdzgycxg.jpg" class="m-1" data-lightbox="gallery" data-title="Image 1">
-        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735526/hugo/jcos.io/cotc/yfixz0m9wugdhdzgycxg.jpg" class="rounded-lg shadow-lg" alt="Image 1">
+    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735526/hugo/jcos.io/cotc/yfixz0m9wugdhdzgycxg.jpg" class="m-1" data-lightbox="gallery" data-title="Octopath Traveler: Champions of the Continent screenshot 5">
+        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735526/hugo/jcos.io/cotc/yfixz0m9wugdhdzgycxg.jpg" class="rounded-lg shadow-lg" alt="Octopath Traveler: Champions of the Continent screenshot 5">
     </a>
-    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735569/hugo/jcos.io/cotc/uxec2xjvsxfmopxnppja.jpg" class="m-1" data-lightbox="gallery" data-title="Image 1">
-        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735569/hugo/jcos.io/cotc/uxec2xjvsxfmopxnppja.jpg" class="rounded-lg shadow-lg" alt="Image 1">
+    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735569/hugo/jcos.io/cotc/uxec2xjvsxfmopxnppja.jpg" class="m-1" data-lightbox="gallery" data-title="Octopath Traveler: Champions of the Continent screenshot 6">
+        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1754735569/hugo/jcos.io/cotc/uxec2xjvsxfmopxnppja.jpg" class="rounded-lg shadow-lg" alt="Octopath Traveler: Champions of the Continent screenshot 6">
     </a>
 </div>
 
