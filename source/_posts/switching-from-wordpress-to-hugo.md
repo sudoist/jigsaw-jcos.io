@@ -129,4 +129,6 @@ What do you think?
 
 Are you considering moving to static site generators like VuePress, Jekyll and Hugo?
 
+---
 
+**Update (December 16, 2026):** A few years later, I moved my blog to Jigsaw. I wrote about what happened in [Breaking Up My Personal Website](/posts/breaking-up-my-personal-website/).
