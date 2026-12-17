@@ -3,7 +3,7 @@ extends: _layouts.post
 section: content
 title: "So Many Games, So Little Time: Final Fantasy VI"
 date: 2026-12-17
-description: "How an FFBE collaboration sent me back to Final Fantasy VI, and why I ended up finishing the SNES game again."
+description: "How Kefka in Final Fantasy Brave Exvius sent me back to Final Fantasy VI, and what I noticed when I finally finished it again."
 cover_image: /assets/img/ff6/ffbe-kefka.jpg
 featured: false
 categories: [ gaming ]
@@ -11,15 +11,21 @@ categories: [ gaming ]
 
 I finished Final Fantasy VI on the SNES again on May 9, 2017.
 
-I had already played it before, but the Final Fantasy VI collaboration in Final Fantasy Brave Exvius brought me back to it. Seeing Kefka and the other familiar characters in FFBE made me want to replay the original and finish it again.
+I can't remember if the FFVI characters in Final Fantasy Brave Exvius were collaboration units or part of the general pool. I liked playing with them, though, and I especially remember the Kefka trial or boss fight. It made me curious about what had happened in the original story.
 
-![Kefka from the Final Fantasy VI collaboration in Final Fantasy Brave Exvius](/assets/img/ff6/ffbe-kefka.jpg)
+![Kefka from Final Fantasy Brave Exvius ](/assets/img/ff6/ffbe-kefka.jpg)
 
-The FFBE fight did not go too well for my party. I saved the screenshot anyway. It reminds me how a mobile game collaboration got me to pick up the SNES game again.
+The fight did not go too well for my party. I saved the screenshot anyway. It reminds me how playing FFBE got me to pick up the SNES game again.
 
 ### Back to the SNES
 
-I saved a collection of screenshots from my playthrough. There’s the Opera House encounter with Ultros, the Number 024 fight, the Cranes, and a few other moments from the story.
+My first run only got as far as the airship and the world breaking. I remembered that the ending could change depending on whether I managed to get the party back together, including Terra and the others. This time, I finished the whole thing.
+
+I like almost everything about FFVI: the story, the characters, the music. To me, it has some of the things I enjoyed in FFVII and FFVIII, and then there’s Sabin.
+
+When I was a kid, I mostly focused on the combat and skills. I’d skip through the story or move along to the next part. Playing again, I understood more of what was going on, like poisoning the well and taking out the general. I still knew the broad story, but I paid attention to the details this time.
+
+Here are a few of the moments I remembered from the game: Ultros at the Opera House, Number 024, the Cranes, and some of the other boss fights.
 
 <div class="columns-2 md:columns-3 gap-4 space-y-4">
     <a href="/assets/img/ff6/ff6-33.jpg" class="m-1" data-lightbox="gallery" data-title="Exploring a cave">
@@ -54,12 +60,12 @@ I saved a collection of screenshots from my playthrough. There’s the Opera Hou
     </a>
 </div>
 
-I still liked the game enough to follow the collaboration news when Octopath Traveler: Champions of the Continent had its own FFVI event. I recorded a pull video during that collaboration.
-
 ### FFVI in CotC
+
+Years later, Octopath Traveler: Champions of the Continent had its own FFVI collaboration. I pulled for Terra, Locke, and Edgar, and got all three. Edgar ended up at A3, Terra at A1, and Locke at A0. I also recorded the pulls:
 
 <div class="aspect-w-16 aspect-h-9">
     <iframe width="600" height="338" src="https://www.youtube.com/embed/DhbAce5FEwA" frameborder="0" allowfullscreen></iframe>
 </div>
 
-I need to update the details of the CotC collaboration later. For now, this video is a nice reminder of how often I come back to FFVI, whether it’s the original game or a crossover.
+I still need to add the CotC collaboration screenshots, but the pull video is a nice reminder of how often I come back to FFVI, whether it’s the original game or a crossover.
