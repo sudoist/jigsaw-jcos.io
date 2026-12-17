@@ -1,7 +1,7 @@
 ---
 extends: _layouts.post
 section: content
-title: Three Days of Happiness: A Quick, Satisfying Read
+title: "Three Days of Happiness: A Quick, Satisfying Read"
 date: 2026-12-17
 description: A short, memorable manga about finding meaning in the time you have, and the joy of discovering a good read in person.
 cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1797504026/ggbpbpay3n9xcbwfshfj.jpg
