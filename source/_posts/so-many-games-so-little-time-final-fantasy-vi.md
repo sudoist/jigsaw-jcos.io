@@ -4,7 +4,7 @@ section: content
 title: "So Many Games, So Little Time: Final Fantasy VI"
 date: 2026-12-17
 description: "How Kefka in Final Fantasy Brave Exvius sent me back to Final Fantasy VI, and what I noticed when I finally finished it again."
-cover_image: /assets/img/ff6/ffbe-kefka.jpg
+cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1797468856/u69lrzm9qd7snwicmdqh.png
 featured: false
 categories: [ gaming ]
 ---
@@ -13,7 +13,7 @@ I finished Final Fantasy VI on the SNES again on May 9, 2017.
 
 I can't remember if the FFVI characters in Final Fantasy Brave Exvius were collaboration units or part of the general pool. I liked playing with them, though, and I especially remember the Kefka trial or boss fight. It made me curious about what had happened in the original story.
 
-![Kefka from Final Fantasy Brave Exvius ](/assets/img/ff6/ffbe-kefka.jpg)
+![Kefka from Final Fantasy Brave Exvius](https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1797468856/u69lrzm9qd7snwicmdqh.png)
 
 The fight did not go too well for my party. I saved the screenshot anyway. It reminds me how playing FFBE got me to pick up the SNES game again.
 
@@ -62,10 +62,21 @@ Here are a few of the moments I remembered from the game: Ultros at the Opera Ho
 
 ### FFVI in CotC
 
-Years later, Octopath Traveler: Champions of the Continent had its own FFVI collaboration. I pulled for Terra, Locke, and Edgar, and got all three. Edgar ended up at A3, Terra at A1, and Locke at A0. I also recorded the pulls:
+Years later, Octopath Traveler: Champions of the Continent had its own FFVI collaboration. I pulled for Terra, Locke, and Edgar, and got all three. Edgar ended up at A3, Terra at A1, and Locke at A0.
+
+<div class="columns-2 gap-4 space-y-4">
+    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1797469224/kgwky3bb6xz0b7rjhxnw.jpg" class="m-1" data-lightbox="gallery" data-title="FFVI collaboration banner in Octopath Traveler: Champions of the Continent">
+        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1797469224/kgwky3bb6xz0b7rjhxnw.jpg" class="rounded-lg shadow-lg" alt="Final Fantasy VI collaboration banner in Octopath Traveler: Champions of the Continent">
+    </a>
+    <a href="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1797469224/enwvsat6txbtjga2dwvc.jpg" class="m-1" data-lightbox="gallery" data-title="FFVI collaboration banner in Octopath Traveler: Champions of the Continent">
+        <img src="https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1797469224/enwvsat6txbtjga2dwvc.jpg" class="rounded-lg shadow-lg" alt="Final Fantasy VI collaboration banner in Octopath Traveler: Champions of the Continent">
+    </a>
+</div>
+
+I also recorded the pulls:
 
 <div class="aspect-w-16 aspect-h-9">
     <iframe width="600" height="338" src="https://www.youtube.com/embed/DhbAce5FEwA" frameborder="0" allowfullscreen></iframe>
 </div>
 
-I still need to add the CotC collaboration screenshots, but the pull video is a nice reminder of how often I come back to FFVI, whether it’s the original game or a crossover.
+I still need to update a few details around the CotC collaboration, but the banners and pull video are a nice reminder of how often I come back to FFVI, whether it’s the original game or a crossover.
