@@ -79,4 +79,4 @@ I also recorded the pulls:
     <iframe width="600" height="338" src="https://www.youtube.com/embed/DhbAce5FEwA" frameborder="0" allowfullscreen></iframe>
 </div>
 
-I still need to update a few details around the CotC collaboration, but the banners and pull video are a nice reminder of how often I come back to FFVI, whether it’s the original game or a crossover.
+The banners and pull video are a nice reminder of how often I come back to FFVI, whether it’s the original game or a crossover.
