@@ -4,35 +4,62 @@ section: content
 title: "So Many Games, So Little Time: Final Fantasy VI"
 date: 2026-12-17
 description: "How an FFBE collaboration sent me back to Final Fantasy VI, and why I ended up finishing the SNES game again."
-cover_image: /assets/img/ff6-kefka-ffbe.jpg
+cover_image: /assets/img/ff6/ffbe-kefka.jpg
 featured: false
 categories: [ gaming ]
 ---
 
-I finished Final Fantasy VI on the SNES again in May 2017. I had played it before, but the Final Fantasy Brave Exvius collaboration brought Kefka and the game back to mind. Seeing those characters in FFBE made me want to revisit the original and see it through again.
+I finished Final Fantasy VI on the SNES again on May 9, 2017.
 
-That Kefka fight in FFBE was rough. My party was getting wiped out, but I still remember the screenshot because it captures the moment that sent me back to the SNES game.
+I had already played it before, but the Final Fantasy VI collaboration in Final Fantasy Brave Exvius brought me back to it. Seeing Kefka and the other familiar characters in FFBE made me want to replay the original and finish it again.
 
-![Kefka from the Final Fantasy VI collaboration in Final Fantasy Brave Exvius](../assets/img/ff6-kefka-ffbe.jpg)
+![Kefka from the Final Fantasy VI collaboration in Final Fantasy Brave Exvius](/assets/img/ff6/ffbe-kefka.jpg)
 
-I saved a bunch of FFVI screenshots and notes while playing. Some were downloaded from GameFAQs, so I’m leaving those out of this draft until I can add proper credits.
+The FFBE fight did not go too well for my party. I saved the screenshot anyway. It reminds me how a mobile game collaboration got me to pick up the SNES game again.
 
-### Back to FFVI
+### Back to the SNES
 
-I already knew the story and the characters, but playing through the game again reminded me why I liked it. There’s a large cast, a world that changes dramatically, and plenty of moments that still land even when you know what’s coming.
+I saved a collection of screenshots from my playthrough. There’s the Opera House encounter with Ultros, the Number 024 fight, the Cranes, and a few other moments from the story.
 
-I had also kept notes and reference screenshots for things like the World of Ruin. Those helped me remember the route and some of the details I might otherwise have missed.
+<div class="columns-2 md:columns-3 gap-4 space-y-4">
+    <a href="/assets/img/ff6/ff6-33.jpg" class="m-1" data-lightbox="gallery" data-title="Exploring a cave">
+        <img src="/assets/img/ff6/ff6-33.jpg" class="rounded-lg shadow-lg" alt="Final Fantasy VI cave exploration">
+    </a>
+    <a href="/assets/img/ff6/ff6-34.jpg" class="m-1" data-lightbox="gallery" data-title="Ultros at the Opera House">
+        <img src="/assets/img/ff6/ff6-34.jpg" class="rounded-lg shadow-lg" alt="Ultros at the Opera House">
+    </a>
+    <a href="/assets/img/ff6/ff6-37.jpg" class="m-1" data-lightbox="gallery" data-title="Ifrit and Shiva">
+        <img src="/assets/img/ff6/ff6-37.jpg" class="rounded-lg shadow-lg" alt="The Ifrit and Shiva battle">
+    </a>
+    <a href="/assets/img/ff6/ff6-38.jpg" class="m-1" data-lightbox="gallery" data-title="Number 024">
+        <img src="/assets/img/ff6/ff6-38.jpg" class="rounded-lg shadow-lg" alt="The Number 024 boss battle">
+    </a>
+    <a href="/assets/img/ff6/ff6-39.jpg" class="m-1" data-lightbox="gallery" data-title="The Cranes">
+        <img src="/assets/img/ff6/ff6-39.jpg" class="rounded-lg shadow-lg" alt="The Cranes boss battle">
+    </a>
+    <a href="/assets/img/ff6/ff6-40.jpg" class="m-1" data-lightbox="gallery" data-title="Left Blade and Right Blade">
+        <img src="/assets/img/ff6/ff6-40.jpg" class="rounded-lg shadow-lg" alt="Left Blade and Right Blade">
+    </a>
+    <a href="/assets/img/ff6/ff6-43.jpg" class="m-1" data-lightbox="gallery" data-title="Ramuh and the fallen soldiers">
+        <img src="/assets/img/ff6/ff6-43.jpg" class="rounded-lg shadow-lg" alt="Ramuh tells the party about the fallen soldiers">
+    </a>
+    <a href="/assets/img/ff6/ff6-44.jpg" class="m-1" data-lightbox="gallery" data-title="FlameEater">
+        <img src="/assets/img/ff6/ff6-44.jpg" class="rounded-lg shadow-lg" alt="The FlameEater boss battle">
+    </a>
+    <a href="/assets/img/ff6/ff6-45.jpg" class="m-1" data-lightbox="gallery" data-title="Ultros: I was just thinking about you!">
+        <img src="/assets/img/ff6/ff6-45.jpg" class="rounded-lg shadow-lg" alt="Ultros says, I was just thinking about you">
+    </a>
+    <a href="/assets/img/ff6/ff6-47.jpg" class="m-1" data-lightbox="gallery" data-title="Strago">
+        <img src="/assets/img/ff6/ff6-47.jpg" class="rounded-lg shadow-lg" alt="Strago's character introduction">
+    </a>
+</div>
 
-<!-- Add a credited gameplay screenshot gallery here when sources are confirmed. -->
+I still liked the game enough to follow the collaboration news when Octopath Traveler: Champions of the Continent had its own FFVI event. I recorded a pull video during that collaboration.
 
-### The collaboration came around again
-
-Years later, Octopath Traveler: Champions of the Continent had its own FFVI collaboration. I recorded a pull video, which is a nice little bookend to the FFBE event that got me replaying the original in the first place.
+### FFVI in CotC
 
 <div class="aspect-w-16 aspect-h-9">
     <iframe width="600" height="338" src="https://www.youtube.com/embed/DhbAce5FEwA" frameborder="0" allowfullscreen></iframe>
 </div>
 
-I still need to update the details around the CotC collaboration and add the matching screenshots. For now, the main thing I wanted to keep is that this event brought back the same FFVI nostalgia for me.
-
-So, a mobile game collaboration got me to replay a SNES RPG from the 90s. Not a bad reason to go back.
+I need to update the details of the CotC collaboration later. For now, this video is a nice reminder of how often I come back to FFVI, whether it’s the original game or a crossover.
