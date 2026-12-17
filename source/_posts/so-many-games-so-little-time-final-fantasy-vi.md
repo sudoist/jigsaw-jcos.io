@@ -11,6 +11,10 @@ categories: [ gaming ]
 
 I finished Final Fantasy VI on the SNES again on May 9, 2017.
 
+That was almost ten years ago now. I found the old Trello card where I’d written down that I finished it.
+
+![Trello card from May 9, 2017: finished FF6 SNES](https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1797466460/uvqrnik5c6wawxshzgpr.png)
+
 I can't remember if the FFVI characters in Final Fantasy Brave Exvius were collaboration units or part of the general pool. I liked playing with them, though, and I especially remember the Kefka trial or boss fight. It made me curious about what had happened in the original story.
 
 ![Kefka from Final Fantasy Brave Exvius](https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1797468856/u69lrzm9qd7snwicmdqh.png)
