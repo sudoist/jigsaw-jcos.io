@@ -15,6 +15,8 @@ categories: [ reading, manga, favorites ]
 
 **Status:** Completed
 
+**Type:** Manga – Read right to left
+
 Imagine having a few drinks with a friend and you start talking about all the things you hate about the world.
 
 That's what the first few chapters of Drama Queen felt like to me.
