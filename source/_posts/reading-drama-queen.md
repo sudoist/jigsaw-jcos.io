@@ -11,6 +11,8 @@ categories: [ reading, manga, favorites ]
 
 **Author:** Kuraku Ichikawa
 
+**Published:** 2024–2026
+
 **Status:** Completed
 
 Imagine having a few drinks with a friend and you start talking about all the things you hate about the world.
