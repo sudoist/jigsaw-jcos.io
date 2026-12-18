@@ -9,6 +9,16 @@ featured: true
 categories: [ manga ]
 ---
 
+**Author:** Sugaru Miaki (Original Story)
+
+**Illustrator:** Shouichi Taguchi
+
+**Published:** 2016–2017
+
+**Status:** Completed
+
+**Type:** Manga – Read right to left
+
 I came across *Three Days of Happiness* while looking for a short, completed seinen manga. Maybe I saw it recommended in a comment section, or maybe it was on Reddit. I don’t remember exactly, but it sounded like the kind of quick read I was looking for.
 
 I liked both main characters. They’re almost opposites, but neither is really a bad person. Once you learn more about them, you see they’ve both had a rough time. Kusunoki is broke and feels like he’s done everything right, but still ended up with nothing to show for it. Miyagi is sympathetic in her own way, and her choices show how much she cares about him.
