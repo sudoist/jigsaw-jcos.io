@@ -1,7 +1,7 @@
 ---
 extends: _layouts.post
 section: content
-title: "So Many Games, So Little Time: Final Fantasy VI"
+title: "So many games, so little time: Final Fantasy VI"
 date: 2026-12-17
 description: "How Kefka in Final Fantasy Brave Exvius sent me back to Final Fantasy VI, and what I noticed when I finally finished it again."
 cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1797468856/u69lrzm9qd7snwicmdqh.png
