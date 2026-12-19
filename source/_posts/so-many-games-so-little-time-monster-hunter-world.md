@@ -1,9 +1,9 @@
 ---
 extends: _layouts.post
 section: content
-title: "So Many Games, So Little Time: Monster Hunter World"
+title: "So many games, so little time: Monster Hunter World"
 date: 2026-12-20
-description: From bonk to poke, here’s a quick look back at my time with Monster Hunter: World.
+description: "From bonk to poke, here’s a quick look back at my time with Monster Hunter: World."
 cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1797698724/wkiyngwsypcpz0xllejd.webp
 featured: false
 categories: [ gaming ]
