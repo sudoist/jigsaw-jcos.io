@@ -17,7 +17,7 @@ categories: [ reading, manhwa, favorites ]
 
 **Type:** Manhwa – Read left to right
 
-### What's It About?
+### A civil engineer inside a novel
 
 Another isekai story, but this time a civil engineering student wakes up as one of the characters in a novel he was reading.
 
@@ -25,7 +25,7 @@ His family is drowning in debt, so he uses his engineering knowledge to make mon
 
 He also somehow manages to turn everyone into his laborers.
 
-### My Thoughts
+### Water is good. Water is Lloyd.
 
 Water is good. Water is Lloyd. Lloyd is good.
 
