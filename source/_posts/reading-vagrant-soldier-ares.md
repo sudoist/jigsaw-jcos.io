@@ -17,13 +17,13 @@ categories: [ reading, manhwa, favorites ]
 
 **Type:** Manhwa – Read left to right
 
-### What's It About?
+### A swordsman joins the mercenaries
 
 Ares is a young swordsman who joins a group of mercenaries while looking for the Red-Eyed Swordsman, the man responsible for his master's death.
 
 The story follows Ares and his companions as they get involved in wars between different nations.
 
-### My Thoughts
+### Battles, friendships, and real stakes
 
 I think I found this through a Reddit recommendation while looking for something completed to read.
 

@@ -19,7 +19,7 @@ categories: [ reading, manga, favorites ]
 
 **Type:** Manga – Read right to left
 
-### What's It About?
+### A student with missing time
 
 Eiji is a college student and the son of a serial killer known as LL.
 
@@ -27,7 +27,7 @@ He starts waking up with no memory of the past few days and finds out that he ha
 
 I'll leave it at that.
 
-### My Thoughts
+### A thriller that kept me reading
 
 I found this manga while looking for a completed seinen manga to read. My usual search.
 
