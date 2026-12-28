@@ -4,7 +4,7 @@ section: content
 title: "My Four-Step Process for Blogging"
 date: 2026-12-28
 description: "How I turn loose ideas into blog posts through discussion, polishing, and a final review."
-cover_image: /assets/img/my-four-step-process-for-blogging.webp
+cover_image: https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1798432596/hugo/jcos.io/krdr6kzdyqg04zyi2rvz.png
 featured: false
 categories: [ anything-goes ]
 ---
