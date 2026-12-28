@@ -3,7 +3,8 @@ extends: _layouts.post
 section: content
 title: "My Four-Step Process for Blogging"
 date: 2026-12-28
-description: "How I go from a loose idea to a published post through discussion, polishing, and a final review."
+description: "How I turn loose ideas into blog posts through discussion, polishing, and a final review."
+cover_image: /assets/img/my-four-step-process-for-blogging.webp
 featured: false
 categories: [ anything-goes ]
 ---
