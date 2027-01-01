@@ -11,7 +11,7 @@ categories: [ gaming ]
 
 I wanted to be a streamer back then. Or maybe a gaming YouTuber.
 
-I’d already recorded dozens of gameplay videos without commentary: *Path of Exile*, *Paladins*, *Warframe*, *Hearthstone*. Then I tried Gwent.
+I’d already recorded dozens of gameplay videos without commentary: *Path of Exile*, *Paladins*, *Warframe*, *Hearthstone*. Then I tried Gwent. These recordings are from September 2018.
 
 After getting hooked on *Witcher 3*, especially the in-game Gwent, I thought this might be the one to try. It looked pretty relaxed, and the rules seemed simple enough: play your cards, build up your score, and try to finish with more points than the other player.
 
